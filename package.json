@@ -14,7 +14,7 @@
     "fmt": "oxfmt --write ."
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/lucide": "^1.2.168",
     "@oxc-node/cli": "^1.0.4",
     "@oxc-node/core": "^1.0.4",
     "@types/node": "^24.19.5",
@@ -23,18 +23,18 @@
     "@vueuse/core": "^15.1.0",
     "floating-vue": "^5.4.0",
     "minisearch": "^7.2.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "p-queue": "^10.0.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unplugin-icons": "^24.0.1",
     "valibot": "^1.6.0",
     "verkit": "^0.5.0",
     "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-group-icons": "^1.8.2",
-    "vue": "^3.5.47",
-    "wrangler": "^4.173.1"
+    "vue": "^3.5.48",
+    "wrangler": "^4.176.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
