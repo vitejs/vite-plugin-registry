@@ -91,7 +91,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 63
+    "weeklyDownloads": 34
   },
   {
     "name": "@0x-jerry/unplugin-svg-component",
@@ -468,7 +468,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 10
   },
   {
     "name": "@aaqiljamal/visual-editor-vite",
@@ -657,6 +657,39 @@
     "weeklyDownloads": 26
   },
   {
+    "name": "@ac-tool/web-polyfills-plugin",
+    "description": "Installs @ac-kit/web-polyfills in an application or a command line built with Vite, Rollup, Rolldown or esbuild: only what its targets lack.",
+    "keywords": [
+      "esbuild-plugin",
+      "polyfill",
+      "rolldown-plugin",
+      "rollup-plugin",
+      "vite-plugin"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@ac-tool/web-polyfills-plugin",
+      "repository": "https://git.grenadine.io/anthochamp/node-essentials",
+      "homepage": "https://anthochamp.pages.grenadine.io/node-essentials/tool/"
+    },
+    "version": "0.1.0",
+    "updatedAt": "2026-12-26T20:43:17.592Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": ">=7"
+      },
+      "rollup": {
+        "type": "compatible",
+        "versions": ">=4"
+      },
+      "rolldown": {
+        "type": "compatible",
+        "versions": ">=1"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
     "name": "@accup/vite-plugin-hogen",
     "description": "Vite plugin for emitting assets from TypeScript files matched by user-defined rules.",
     "keywords": [
@@ -682,7 +715,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27
+    "weeklyDownloads": 10
   },
   {
     "name": "@achmadk/vite-plugin-react-remove-devtools",
@@ -827,8 +860,8 @@
       "repository": "https://github.com/acusti/uikit",
       "homepage": "https://github.com/acusti/uikit/tree/main/packages/sheets#readme"
     },
-    "version": "3.0.0",
-    "updatedAt": "2026-12-11T22:03:40.404Z",
+    "version": "3.1.0",
+    "updatedAt": "2026-12-27T01:47:09.701Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -841,7 +874,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2075
+    "weeklyDownloads": 3250
   },
   {
     "name": "@acusti/vite-plugin-react-compiler",
@@ -877,7 +910,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2998
+    "weeklyDownloads": 3330
   },
   {
     "name": "@acusti/vite-plugin-svg-react",
@@ -1016,7 +1049,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 11
   },
   {
     "name": "@adesso-se/vite-plugin-legacy-js-concat",
@@ -1118,7 +1151,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 45
+    "weeklyDownloads": 17
   },
   {
     "name": "@adsentinel/vite",
@@ -1841,7 +1874,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 55
+    "weeklyDownloads": 13
   },
   {
     "name": "@agentlayerweb/vite-plugin",
@@ -1871,7 +1904,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 44
+    "weeklyDownloads": 19
   },
   {
     "name": "@agentlensjs/vite-plugin",
@@ -1930,8 +1963,8 @@
       "repository": "https://github.com/agentmarkup/agentmarkup",
       "homepage": "https://agentmarkup.dev"
     },
-    "version": "0.8.2",
-    "updatedAt": "2026-12-24T09:59:28.261Z",
+    "version": "0.9.0",
+    "updatedAt": "2026-12-26T08:06:24.947Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -1944,7 +1977,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 117
+    "weeklyDownloads": 531
   },
   {
     "name": "@agentnext/vite",
@@ -2057,7 +2090,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 484
+    "weeklyDownloads": 33
   },
   {
     "name": "@ai-admin-platform/build-tools",
@@ -3478,7 +3511,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 521
+    "weeklyDownloads": 27
   },
   {
     "name": "@anchanix/unplugin-fluent",
@@ -4104,8 +4137,8 @@
       "repository": "https://github.com/damianricobelli/anyseo",
       "homepage": "https://anyseo.vercel.app/docs/v0/vue/"
     },
-    "version": "0.2.0",
-    "updatedAt": "2026-12-24T18:45:46.350Z",
+    "version": "0.3.0",
+    "updatedAt": "2026-12-27T05:30:50.823Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -4118,7 +4151,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 636
   },
   {
     "name": "@anzohost/vite-plugin-chunked",
@@ -4149,7 +4182,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 111
+    "weeklyDownloads": 14
   },
   {
     "name": "@apad/vite-plugin",
@@ -4327,8 +4360,8 @@
       "repository": "https://github.com/jul6art/apiprofiler",
       "homepage": "https://github.com/jul6art/apiprofiler#readme"
     },
-    "version": "1.3.0",
-    "updatedAt": "2026-12-15T15:51:27.414Z",
+    "version": "1.4.0",
+    "updatedAt": "2026-12-26T14:01:35.142Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -4341,7 +4374,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 291
+    "weeklyDownloads": 43
   },
   {
     "name": "@aporialab/overdraw-audit",
@@ -4629,8 +4662,8 @@
       "repository": "https://github.com/getarbol/nube",
       "homepage": "https://github.com/getarbol/nube#readme"
     },
-    "version": "3.0.0",
-    "updatedAt": "2026-12-26T04:24:15.403Z",
+    "version": "3.3.0",
+    "updatedAt": "2026-12-27T03:42:17.065Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -4643,7 +4676,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1070
+    "weeklyDownloads": 1257
   },
   {
     "name": "@arco-plugins/unplugin-react",
@@ -4765,7 +4798,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 5
   },
   {
     "name": "@ariesclark/unplugin-macros",
@@ -4861,7 +4894,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15434
+    "weeklyDownloads": 14675
   },
   {
     "name": "@arkenv/vite-plugin",
@@ -4885,8 +4918,8 @@
       "repository": "https://github.com/yamcodes/arkenv",
       "homepage": "https://arkenv.js.org"
     },
-    "version": "1.0.0-rc.6",
-    "updatedAt": "2026-12-23T20:17:23.900Z",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-26T19:40:19.151Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -4912,7 +4945,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 5415
+    "weeklyDownloads": 4776
   },
   {
     "name": "@arponascension/express-inertia",
@@ -5051,7 +5084,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 53
+    "weeklyDownloads": 7
   },
   {
     "name": "@ashu_guo/unplugin-imagemin",
@@ -5296,7 +5329,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6944883
+    "weeklyDownloads": 7235585
   },
   {
     "name": "@astropub/assist",
@@ -6057,7 +6090,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 5
   },
   {
     "name": "@avoidray/click-to-source",
@@ -6325,7 +6358,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 254
+    "weeklyDownloads": 68
   },
   {
     "name": "@azimutlabs/rollup-plugin-external",
@@ -7079,7 +7112,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 306
+    "weeklyDownloads": 26
   },
   {
     "name": "@baykar/unplugin-svelte2react",
@@ -8361,6 +8394,35 @@
     "weeklyDownloads": 15
   },
   {
+    "name": "@bnana-phone/kit",
+    "description": "The types and the Vite plugin for custom apps of the Bnana Phone for americasm.",
+    "keywords": [
+      "react",
+      "vite-plugin",
+      "phone",
+      "americasm"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@bnana-phone/kit",
+      "repository": "https://github.com/fynnhaupt/bnana-phone-sdk"
+    },
+    "version": "0.0.0",
+    "updatedAt": "2026-12-26T16:49:09.054Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": "^8.0.0"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
     "name": "@bonsaicss/rollup-plugin",
     "description": "BonsaiCSS Rollup plugin — prune unused CSS during Rollup builds 🌳",
     "keywords": [
@@ -8546,7 +8608,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 903
+    "weeklyDownloads": 1215
   },
   {
     "name": "@botim/mp-debug-sdk",
@@ -8769,7 +8831,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28
+    "weeklyDownloads": 34
   },
   {
     "name": "@brika/i18n-devtools",
@@ -9014,7 +9076,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29
+    "weeklyDownloads": 7
   },
   {
     "name": "@browser-review/vite-plugin",
@@ -9044,7 +9106,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 3
   },
   {
     "name": "@browsonic/build-tools",
@@ -9081,7 +9143,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 150
+    "weeklyDownloads": 48
   },
   {
     "name": "@brrock/vite-plugin-rewrite-all",
@@ -9996,7 +10058,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 6
   },
   {
     "name": "@casablanca-css/styled",
@@ -11609,7 +11671,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15268943
+    "weeklyDownloads": 14878496
   },
   {
     "name": "@cmfx/vite-plugin-about",
@@ -11699,7 +11761,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 76
+    "weeklyDownloads": 9
   },
   {
     "name": "@cn-xufei/vite-plugin-svg-icons",
@@ -12421,7 +12483,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 103
+    "weeklyDownloads": 19
   },
   {
     "name": "@comet-speedtest/mock",
@@ -12684,7 +12746,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 186
+    "weeklyDownloads": 60
   },
   {
     "name": "@confkit/vite",
@@ -12716,7 +12778,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 2
   },
   {
     "name": "@contentia/vite-plugin",
@@ -13060,8 +13122,8 @@
       "repository": "https://github.com/Cratis/Arc",
       "homepage": "https://www.cratis.io/arc/"
     },
-    "version": "25.89.0",
-    "updatedAt": "2026-12-25T13:34:17.203Z",
+    "version": "25.91.3",
+    "updatedAt": "2026-12-27T05:17:31.958Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -13245,7 +13307,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 519357
+    "weeklyDownloads": 504791
   },
   {
     "name": "@csp-plugins/unplugin",
@@ -13650,8 +13712,8 @@
       "repository": "https://github.com/storm-software/cyclone-ui",
       "homepage": "https://github.com/storm-software/cyclone-ui#readme"
     },
-    "version": "0.0.145",
-    "updatedAt": "2026-12-26T02:24:04.457Z",
+    "version": "0.0.146",
+    "updatedAt": "2026-12-27T04:50:45.895Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -13664,7 +13726,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1335
+    "weeklyDownloads": 1599
   },
   {
     "name": "@cyrene/vite-plugin-cyr",
@@ -13855,7 +13917,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 8
   },
   {
     "name": "@d-ui/core",
@@ -13887,7 +13949,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 6
   },
   {
     "name": "@dafengzhen/vite-plugin-mp",
@@ -14023,7 +14085,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 266
+    "weeklyDownloads": 21
   },
   {
     "name": "@danendz/vite-dev-tools",
@@ -14419,8 +14481,8 @@
       "npm": "https://npmx.dev/package/@databuddy/sdk",
       "homepage": "https://databuddy.cc"
     },
-    "version": "3.12.20",
-    "updatedAt": "2026-12-25T16:20:26.800Z",
+    "version": "3.12.28",
+    "updatedAt": "2026-12-27T08:02:34.285Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -14432,7 +14494,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 32030
+    "weeklyDownloads": 32695
   },
   {
     "name": "@datacircle/vite-plugin",
@@ -14588,7 +14650,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 706088
+    "weeklyDownloads": 659436
   },
   {
     "name": "@datadog/webpack-plugin",
@@ -14618,7 +14680,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40770
+    "weeklyDownloads": 34438
   },
   {
     "name": "@datarose/rollup-plugin-minify",
@@ -15028,7 +15090,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 2
   },
   {
     "name": "@decoco/rollup-plugin-macros",
@@ -15334,8 +15396,8 @@
       "repository": "https://github.com/deltabox-studio/toolchain",
       "homepage": "https://toolchain.dbx.studio"
     },
-    "version": "3.4.1",
-    "updatedAt": "2026-12-22T20:47:03.234Z",
+    "version": "3.4.12",
+    "updatedAt": "2026-12-27T01:42:33.831Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -15347,7 +15409,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1580
+    "weeklyDownloads": 1325
   },
   {
     "name": "@den-ai/devsite",
@@ -15381,7 +15443,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1305
+    "weeklyDownloads": 573
   },
   {
     "name": "@deniz-blue/vite-plugins",
@@ -15767,7 +15829,7 @@
         "versions": "1.x || ^1.0.0-beta || ^1.0.0-rc"
       }
     },
-    "weeklyDownloads": 244
+    "weeklyDownloads": 13
   },
   {
     "name": "@depup/rollup__plugin-babel",
@@ -16040,7 +16102,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 3
   },
   {
     "name": "@depup/vite-plugin-svgr",
@@ -16912,7 +16974,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 2
   },
   {
     "name": "@dhiwise/component-tagger",
@@ -18814,7 +18876,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 380
+    "weeklyDownloads": 232
   },
   {
     "name": "@dyad-org/react-vite-component-tagger",
@@ -18870,7 +18932,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27222
+    "weeklyDownloads": 29625
   },
   {
     "name": "@dylanlindgren/next-ui-storybook-vite",
@@ -19154,7 +19216,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 43
+    "weeklyDownloads": 2
   },
   {
     "name": "@easythread/vite",
@@ -19184,7 +19246,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 43
+    "weeklyDownloads": 6
   },
   {
     "name": "@eberlywc/rollup-plugin-rewrite-imports",
@@ -19695,7 +19757,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 127
+    "weeklyDownloads": 20
   },
   {
     "name": "@electro-start/vite-plugin",
@@ -19753,7 +19815,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 264
+    "weeklyDownloads": 12
   },
   {
     "name": "@elementary-swift/vite-plugin-swift-wasm",
@@ -19814,7 +19876,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 183
+    "weeklyDownloads": 40
   },
   {
     "name": "@elliots/unplugin-typical",
@@ -20077,7 +20139,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 177031
+    "weeklyDownloads": 156474
   },
   {
     "name": "@emfax/vite-plugin-vue-markdoc",
@@ -20583,7 +20645,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 19
+    "weeklyDownloads": 6
   },
   {
     "name": "@esdebe/fastify-rolldown-live-reload",
@@ -20811,7 +20873,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 9
   },
   {
     "name": "@evg3/vite-plugin-rewrite-all",
@@ -21255,7 +21317,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27
+    "weeklyDownloads": 5
   },
   {
     "name": "@exuanbo/unplugin-macros",
@@ -21385,7 +21447,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6383
+    "weeklyDownloads": 7388
   },
   {
     "name": "@fbkworks/resolver",
@@ -21415,7 +21477,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 42
+    "weeklyDownloads": 9
   },
   {
     "name": "@fbraem/rollup-plugin-toml",
@@ -21906,7 +21968,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50
+    "weeklyDownloads": 10
   },
   {
     "name": "@fibrae/semi-vite-plugin",
@@ -21958,8 +22020,8 @@
       "repository": "https://github.com/fictjs/fict",
       "homepage": "https://github.com/fictjs/fict#readme"
     },
-    "version": "0.38.0",
-    "updatedAt": "2026-12-22T02:32:43.161Z",
+    "version": "0.39.0",
+    "updatedAt": "2026-12-27T06:58:55.453Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -21972,7 +22034,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 413
+    "weeklyDownloads": 253
   },
   {
     "name": "@figlog/vite-plugin",
@@ -22814,7 +22876,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 499
+    "weeklyDownloads": 112
   },
   {
     "name": "@forkscript/content-mapper",
@@ -22883,7 +22945,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 92982
+    "weeklyDownloads": 77499
   },
   {
     "name": "@formatjs/vite-plugin",
@@ -22953,7 +23015,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 42
+    "weeklyDownloads": 34
   },
   {
     "name": "@foxford/den-plugin",
@@ -23502,7 +23564,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 12
   },
   {
     "name": "@frontendcasebook/explain",
@@ -24692,8 +24754,8 @@
       "repository": "https://gitlab.com/gecole/quasar",
       "homepage": "https://gitlab.com/gecole/quasar#readme"
     },
-    "version": "0.1.0-alpha.0",
-    "updatedAt": "2026-12-24T12:48:03.154Z",
+    "version": "0.1.0-alpha.5",
+    "updatedAt": "2026-12-27T06:48:04.078Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -24706,7 +24768,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 1061
   },
   {
     "name": "@gedhean/rollup-plugin-chrome-extension",
@@ -24887,8 +24949,8 @@
       "repository": "https://github.com/generaltranslation/gt",
       "homepage": "https://github.com/generaltranslation/gt#readme"
     },
-    "version": "12.2.0",
-    "updatedAt": "2026-12-23T05:40:51.705Z",
+    "version": "12.2.1",
+    "updatedAt": "2026-12-26T19:55:57.741Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -24900,7 +24962,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 390516
+    "weeklyDownloads": 379527
   },
   {
     "name": "@genie-react/vite",
@@ -25000,7 +25062,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 3
   },
   {
     "name": "@gerhobbelt/rollup-plugin-babel",
@@ -25243,7 +25305,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 354
   },
   {
     "name": "@gladejs/eleventy",
@@ -25837,8 +25899,8 @@
       "repository": "https://github.com/graftweb/graft",
       "homepage": "https://github.com/graftweb/graft/tree/main/packages/vite-plugin#readme"
     },
-    "version": "0.2.0",
-    "updatedAt": "2026-12-24T19:44:17.446Z",
+    "version": "0.3.1",
+    "updatedAt": "2026-12-26T11:21:46.284Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -25851,7 +25913,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 398
+    "weeklyDownloads": 822
   },
   {
     "name": "@gravity-ui/i18n-optimize-plugin",
@@ -26185,7 +26247,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 9
   },
   {
     "name": "@guodun/plugins",
@@ -27143,7 +27205,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 597
+    "weeklyDownloads": 403
   },
   {
     "name": "@hebilicious/cssforge-unplugin",
@@ -27177,7 +27239,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1253
+    "weeklyDownloads": 979
   },
   {
     "name": "@helios-lang/rollup-plugin",
@@ -27529,7 +27591,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 8
   },
   {
     "name": "@hlmpn/vite-plugin-iconify",
@@ -27797,7 +27859,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 186918
+    "weeklyDownloads": 171222
   },
   {
     "name": "@hono/vite-dev-server",
@@ -27824,7 +27886,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 418571
+    "weeklyDownloads": 446124
   },
   {
     "name": "@hono/vite-ssg",
@@ -28654,7 +28716,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 48
+    "weeklyDownloads": 9
   },
   {
     "name": "@iconcat/vite",
@@ -28801,7 +28863,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 750
+    "weeklyDownloads": 166
   },
   {
     "name": "@idonnyfe/vite-plugin-deploy-to-server",
@@ -29132,7 +29194,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56245
+    "weeklyDownloads": 46468
   },
   {
     "name": "@importable/document",
@@ -29845,7 +29907,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1601119
+    "weeklyDownloads": 1606542
   },
   {
     "name": "@inmargin/vite",
@@ -30291,7 +30353,7 @@
         "versions": ">=1.0.0"
       }
     },
-    "weeklyDownloads": 79
+    "weeklyDownloads": 24
   },
   {
     "name": "@intlify-lry/unplugin-vue-i18n",
@@ -30790,7 +30852,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 472
+    "weeklyDownloads": 337
   },
   {
     "name": "@itznotabug/plaindown",
@@ -31276,7 +31338,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 76
+    "weeklyDownloads": 263
   },
   {
     "name": "@janustack/vite-config-paths",
@@ -31310,11 +31372,11 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 4
   },
   {
     "name": "@jasonsdevspace/design-kit",
-    "description": "Colors, type and controls for a web page or a small app, with React or without it. Design tokens, light and dark themes and CSS components, made to work by plain JavaScript functions or React hooks, for keyboard, screen reader and forced colors.",
+    "description": "Colors, type and controls for a web page or a small app, with React or without it. Design tokens, light and dark themes and CSS components for keyboard, screen reader and forced colors, with plain JavaScript functions and some React hooks for behavior.",
     "keywords": [
       "design-tokens",
       "design-system",
@@ -31334,8 +31396,8 @@
       "repository": "https://github.com/jasonsdevspace/design-kit",
       "homepage": "https://design-kit.dev/"
     },
-    "version": "0.9.20",
-    "updatedAt": "2026-12-25T02:37:10.685Z",
+    "version": "0.9.22",
+    "updatedAt": "2026-12-26T20:02:48.458Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -31348,7 +31410,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1617
+    "weeklyDownloads": 2449
   },
   {
     "name": "@javaabu/manifest",
@@ -31396,8 +31458,8 @@
       "repository": "https://github.com/jay-framework/jay",
       "homepage": "https://jay-framework.dev"
     },
-    "version": "0.26.15",
-    "updatedAt": "2026-12-24T11:55:10.050Z",
+    "version": "0.26.16",
+    "updatedAt": "2026-12-26T18:12:45.685Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -31409,7 +31471,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 698
+    "weeklyDownloads": 846
   },
   {
     "name": "@jay-framework/vite-plugin",
@@ -31425,8 +31487,8 @@
       "repository": "https://github.com/jay-framework/jay",
       "homepage": "https://jay-framework.dev"
     },
-    "version": "0.26.15",
-    "updatedAt": "2026-12-24T11:55:41.639Z",
+    "version": "0.26.16",
+    "updatedAt": "2026-12-26T18:12:49.522Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -31438,7 +31500,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 615
+    "weeklyDownloads": 833
   },
   {
     "name": "@jay-js/inspector",
@@ -31995,7 +32057,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 110
+    "weeklyDownloads": 19
   },
   {
     "name": "@jitar/plugin-vite",
@@ -32128,7 +32190,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 349
+    "weeklyDownloads": 48
   },
   {
     "name": "@jk2908/mdsrc",
@@ -33184,7 +33246,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 33
+    "weeklyDownloads": 3
   },
   {
     "name": "@jsxtools/rollup-plugin-utils",
@@ -33338,7 +33400,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 984
+    "weeklyDownloads": 869
   },
   {
     "name": "@juln/rollup-plugin-node-polyfills",
@@ -33427,7 +33489,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 469
+    "weeklyDownloads": 108
   },
   {
     "name": "@junro/component-tagger",
@@ -33737,8 +33799,8 @@
       "repository": "https://github.com/k35o/k8ordo",
       "homepage": "https://ordo.k8o.me"
     },
-    "version": "6.0.0",
-    "updatedAt": "2026-12-25T16:25:20.899Z",
+    "version": "6.2.0",
+    "updatedAt": "2026-12-27T06:25:39.593Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -33751,7 +33813,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1817
+    "weeklyDownloads": 1640
   },
   {
     "name": "@k8ordo/server",
@@ -34176,7 +34238,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 61
+    "weeklyDownloads": 4
   },
   {
     "name": "@katama-labs/vite-pwa-sveltekit",
@@ -34362,7 +34424,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 3
   },
   {
     "name": "@keboola/vite-plugin-kai-preview",
@@ -34424,7 +34486,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1065
+    "weeklyDownloads": 1167
   },
   {
     "name": "@kekonic/diagrams-unplugin",
@@ -34998,8 +35060,8 @@
       "repository": "https://github.com/kirana-style/kirana",
       "homepage": "https://kirana.style"
     },
-    "version": "0.4.10",
-    "updatedAt": "2026-12-24T13:59:25.897Z",
+    "version": "0.4.11",
+    "updatedAt": "2026-12-26T16:29:56.129Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -35012,7 +35074,7 @@
         "versions": "^1.2.12"
       }
     },
-    "weeklyDownloads": 479
+    "weeklyDownloads": 639
   },
   {
     "name": "@kirana-style/vite",
@@ -35029,8 +35091,8 @@
       "repository": "https://github.com/kirana-style/kirana",
       "homepage": "https://kirana.style"
     },
-    "version": "0.4.10",
-    "updatedAt": "2026-12-24T14:07:37.211Z",
+    "version": "0.4.11",
+    "updatedAt": "2026-12-26T16:35:01.783Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -35043,7 +35105,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 456
+    "weeklyDownloads": 631
   },
   {
     "name": "@kirchdev/vite-plugin-iconify-bundle",
@@ -36179,7 +36241,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 73
+    "weeklyDownloads": 18
   },
   {
     "name": "@kviewui/vite-plugin-autocss",
@@ -36705,7 +36767,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 30494
+    "weeklyDownloads": 26583
   },
   {
     "name": "@lazy-koala/vite-plugin-auto-testid",
@@ -37186,8 +37248,8 @@
       "repository": "https://github.com/kiwiapps-ltd/lensmcp",
       "homepage": "https://github.com/kiwiapps-ltd/lensmcp#readme"
     },
-    "version": "1.26.100",
-    "updatedAt": "2026-12-26T02:18:32.488Z",
+    "version": "1.26.101",
+    "updatedAt": "2026-12-26T21:33:29.790Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -37200,7 +37262,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 3735
+    "weeklyDownloads": 3162
   },
   {
     "name": "@leonardodino/vite-plugin-relay",
@@ -37829,7 +37891,7 @@
         "versions": "^1.0.0-rc.5"
       }
     },
-    "weeklyDownloads": 1296916
+    "weeklyDownloads": 1281915
   },
   {
     "name": "@linhuibin/unplugin-demo",
@@ -37889,7 +37951,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 310
+    "weeklyDownloads": 15
   },
   {
     "name": "@liquefy/cascade.prerender",
@@ -38054,7 +38116,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1492
+    "weeklyDownloads": 1655
   },
   {
     "name": "@lit-material/vite",
@@ -38171,7 +38233,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 6
   },
   {
     "name": "@littlemissrobot/vite-plugin-highfive",
@@ -38239,7 +38301,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 19
+    "weeklyDownloads": 4
   },
   {
     "name": "@liuhlightning/vite-plugins",
@@ -38423,7 +38485,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 231
+    "weeklyDownloads": 197
   },
   {
     "name": "@load28/unplugin-tt",
@@ -38456,6 +38518,42 @@
       }
     },
     "weeklyDownloads": 13
+  },
+  {
+    "name": "@loadable-vite/plugin",
+    "description": "Vite 8 Oxc transform and manifest plugin for @loadable-vite (replaces @loadable/babel-plugin and @loadable/webpack-plugin).",
+    "keywords": [
+      "loadable",
+      "loadable-components",
+      "vite",
+      "vite-8",
+      "vite-plugin",
+      "rolldown",
+      "oxc",
+      "react",
+      "code-splitting",
+      "ssr"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@loadable-vite/plugin",
+      "repository": "https://github.com/mix0000/loadable-vite",
+      "homepage": "https://github.com/mix0000/loadable-vite#readme"
+    },
+    "version": "0.1.0",
+    "updatedAt": "2026-12-26T17:33:24.103Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": "^8.0.0"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
   },
   {
     "name": "@localive/vite",
@@ -39012,7 +39110,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 564
+    "weeklyDownloads": 61
   },
   {
     "name": "@luffyts/vite-plugin-split-profiler",
@@ -39118,7 +39216,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 100
+    "weeklyDownloads": 11
   },
   {
     "name": "@lunapress/rollup-plugin-external",
@@ -39242,7 +39340,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1452
+    "weeklyDownloads": 740
   },
   {
     "name": "@luonghaminhvy/vite-plugin-songma",
@@ -39371,7 +39469,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 2
   },
   {
     "name": "@lute/liquid-ssg",
@@ -40365,7 +40463,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 17769
+    "weeklyDownloads": 15097
   },
   {
     "name": "@magidoc/rollup-plugin-parse-gql-schema",
@@ -40520,7 +40618,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 6
   },
   {
     "name": "@maisonnatm/vite-plugin",
@@ -41214,8 +41312,8 @@
       "repository": "https://github.com/master-co/css",
       "homepage": "https://css.master.co"
     },
-    "version": "2.3.1",
-    "updatedAt": "2026-12-25T19:18:12.996Z",
+    "version": "2.3.2",
+    "updatedAt": "2026-12-26T11:26:00.210Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -41228,7 +41326,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 920
+    "weeklyDownloads": 1321
   },
   {
     "name": "@maxax/elegant-router",
@@ -41353,7 +41451,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 803
+    "weeklyDownloads": 1124
   },
   {
     "name": "@maz-ui/vite-svg-loader",
@@ -41415,7 +41513,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 116
+    "weeklyDownloads": 6
   },
   {
     "name": "@mc-markets/ui",
@@ -41739,8 +41837,8 @@
       "repository": "https://github.com/dean0x/markdown-script",
       "homepage": "https://github.com/dean0x/markdown-script#readme"
     },
-    "version": "0.13.0",
-    "updatedAt": "2026-12-25T11:35:22.334Z",
+    "version": "0.13.1",
+    "updatedAt": "2026-12-27T01:46:14.288Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -41753,7 +41851,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 63
+    "weeklyDownloads": 228
   },
   {
     "name": "@mdscript/vite-plugin",
@@ -41772,8 +41870,8 @@
       "repository": "https://github.com/dean0x/markdown-script",
       "homepage": "https://github.com/dean0x/markdown-script#readme"
     },
-    "version": "0.13.0",
-    "updatedAt": "2026-12-25T11:34:57.476Z",
+    "version": "0.13.1",
+    "updatedAt": "2026-12-27T01:47:00.120Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -41786,7 +41884,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 87
+    "weeklyDownloads": 235
   },
   {
     "name": "@me6iaton/rollup-plugin-styles",
@@ -42122,7 +42220,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 43
+    "weeklyDownloads": 14
   },
   {
     "name": "@mehmetb/rollup-plugin-node-builtins",
@@ -43142,7 +43240,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50946
+    "weeklyDownloads": 44255
   },
   {
     "name": "@midasjs/compiler",
@@ -43313,8 +43411,8 @@
       "repository": "https://github.com/Daydreamer-riri/vite-react-ssg",
       "homepage": "https://github.com/Daydreamer-riri/vite-react-ssg#readme"
     },
-    "version": "0.9.4",
-    "updatedAt": "2026-10-10T13:55:41.483Z",
+    "version": "0.9.5",
+    "updatedAt": "2026-12-27T01:05:40.654Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -43327,7 +43425,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 103
+    "weeklyDownloads": 82
   },
   {
     "name": "@mileszim/useworker-vite",
@@ -43393,7 +43491,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 3
   },
   {
     "name": "@minar-kotonoha/vite-plugin-babel",
@@ -43866,7 +43964,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 135
+    "weeklyDownloads": 27
   },
   {
     "name": "@mistjs/vite-plugin-px2viewport",
@@ -44141,7 +44239,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2368
+    "weeklyDownloads": 2178
   },
   {
     "name": "@mlut/plugins",
@@ -44671,8 +44769,8 @@
       "repository": "https://github.com/module-federation/vite",
       "homepage": "https://github.com/module-federation/vite#readme"
     },
-    "version": "1.26.2",
-    "updatedAt": "2026-12-20T20:20:53.972Z",
+    "version": "1.26.3",
+    "updatedAt": "2026-12-26T14:25:10.610Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -44751,7 +44849,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 319348
+    "weeklyDownloads": 253214
   },
   {
     "name": "@mole-agent/vite-plugin",
@@ -44778,7 +44876,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 42
+    "weeklyDownloads": 6
   },
   {
     "name": "@molecule/app-e2e-preview",
@@ -45001,7 +45099,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50
+    "weeklyDownloads": 4
   },
   {
     "name": "@moper/vite-plugin-drupal-sdc",
@@ -45113,7 +45211,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 183
+    "weeklyDownloads": 21
   },
   {
     "name": "@moritzloewenstein/vite-plugin-sass-glob-import",
@@ -45142,7 +45240,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 269
+    "weeklyDownloads": 26
   },
   {
     "name": "@moritzloewenstein/vite-plugin-zip",
@@ -45169,7 +45267,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 201
+    "weeklyDownloads": 31
   },
   {
     "name": "@moritzloewenstein/vite-wp-theme",
@@ -45196,7 +45294,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 192
+    "weeklyDownloads": 39
   },
   {
     "name": "@morlz/rollup-plugin-scss",
@@ -45226,6 +45324,37 @@
       }
     },
     "weeklyDownloads": 6
+  },
+  {
+    "name": "@moul-co/devtools",
+    "description": "Dev-only TanStack Devtools shell and inspectors for @moul-co/tetra.",
+    "keywords": [
+      "lit",
+      "tetra",
+      "tanstack",
+      "devtools",
+      "vite-plugin"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@moul-co/devtools",
+      "repository": "https://github.com/moul-co/tetra",
+      "homepage": "https://tetra.moul.co/docs/packages/devtools"
+    },
+    "version": "1.0.0-rc.1",
+    "updatedAt": "2026-12-26T14:38:26.282Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": "^8.0.0"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
   },
   {
     "name": "@moult/vite",
@@ -45622,7 +45751,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 5
   },
   {
     "name": "@mvp-kit/vite-sitemap-plugin",
@@ -45902,7 +46031,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 172124
+    "weeklyDownloads": 167077
   },
   {
     "name": "@nablops/vite-plugin",
@@ -46058,7 +46187,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 197
+    "weeklyDownloads": 244
   },
   {
     "name": "@nano_kit/react-ssr",
@@ -46092,7 +46221,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 476
+    "weeklyDownloads": 399
   },
   {
     "name": "@nano_kit/ssr",
@@ -46159,7 +46288,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 199
+    "weeklyDownloads": 244
   },
   {
     "name": "@nanointl/unplugin",
@@ -46601,7 +46730,7 @@
         "versions": "^1.1.1"
       }
     },
-    "weeklyDownloads": 70
+    "weeklyDownloads": 3
   },
   {
     "name": "@nemcss/vite",
@@ -46629,6 +46758,37 @@
       }
     },
     "weeklyDownloads": 46
+  },
+  {
+    "name": "@neon/vite",
+    "description": "Vite plugin that serves the Neon Functions in neon.ts during development and calls them from the browser.",
+    "keywords": [
+      "neon",
+      "vite",
+      "vite-plugin",
+      "functions",
+      "effect"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@neon/vite",
+      "repository": "https://github.com/neondatabase/neon-pkgs",
+      "homepage": "https://github.com/neondatabase/neon-pkgs/tree/main/packages/vite#readme"
+    },
+    "version": "0.1.0",
+    "updatedAt": "2026-12-26T17:39:07.552Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": "^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 328
   },
   {
     "name": "@neonwave/devtag-vite",
@@ -47010,7 +47170,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 123423
+    "weeklyDownloads": 119885
   },
   {
     "name": "@netlify/vite-plugin-netlify-edge",
@@ -47097,7 +47257,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 59719
+    "weeklyDownloads": 60884
   },
   {
     "name": "@nette/vite-plugin",
@@ -47300,8 +47460,8 @@
       "npm": "https://npmx.dev/package/@newses/pressroom",
       "repository": "https://github.com/newses-app/pressroom"
     },
-    "version": "0.1.0-rc.1",
-    "updatedAt": "2026-12-26T03:53:06.425Z",
+    "version": "0.2.1",
+    "updatedAt": "2026-12-27T05:17:50.379Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -47411,7 +47571,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 99
+    "weeklyDownloads": 30
   },
   {
     "name": "@ng-annotate/vite-plugin",
@@ -47673,8 +47833,8 @@
       "repository": "https://github.com/uhyo/nitrogql",
       "homepage": "https://github.com/uhyo/nitrogql#readme"
     },
-    "version": "2.1.0",
-    "updatedAt": "2026-10-30T10:48:03.942Z",
+    "version": "2.2.0",
+    "updatedAt": "2026-12-26T15:42:06.287Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -47686,7 +47846,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 119
+    "weeklyDownloads": 219
   },
   {
     "name": "@nkuru/crit",
@@ -48346,8 +48506,8 @@
       "repository": "https://github.com/kimgranlund/nowind",
       "homepage": "https://kimgranlund.github.io/nowind/"
     },
-    "version": "1.6.5",
-    "updatedAt": "2026-12-24T21:09:15.995Z",
+    "version": "1.6.8",
+    "updatedAt": "2026-12-27T05:51:51.831Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -48359,7 +48519,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2731
+    "weeklyDownloads": 3141
   },
   {
     "name": "@nprpc/vite-plugin",
@@ -48391,7 +48551,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 6
   },
   {
     "name": "@nreactive/vite",
@@ -48739,7 +48899,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 97
+    "weeklyDownloads": 16
   },
   {
     "name": "@nwire/scan",
@@ -48847,7 +49007,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 71
+    "weeklyDownloads": 9
   },
   {
     "name": "@o7/favicon",
@@ -49001,7 +49161,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 3
   },
   {
     "name": "@octoper/vite-plugin-remix-cf-workers",
@@ -49962,7 +50122,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 249
+    "weeklyDownloads": 10
   },
   {
     "name": "@ohos-ports/vite-plugin-sass-dts",
@@ -50159,7 +50319,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 249
+    "weeklyDownloads": 14
   },
   {
     "name": "@ohos-ports/vitejs-plugin-react-swc",
@@ -50289,6 +50449,42 @@
     },
     "version": "0.1.0-alpha.2",
     "updatedAt": "2026-12-26T02:11:29.320Z",
+    "compatibility": {
+      "vite": {
+        "type": "unknown"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
+    "name": "@okeru/pwa",
+    "description": "Makes a web app installable and usable offline, whatever it is built with. No dependencies.",
+    "keywords": [
+      "pwa",
+      "progressive-web-app",
+      "service-worker",
+      "offline",
+      "manifest",
+      "vite-plugin",
+      "nextjs",
+      "nuxt",
+      "sveltekit",
+      "astro",
+      "hono"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@okeru/pwa",
+      "repository": "https://github.com/aozame-io/okeru",
+      "homepage": "https://github.com/aozame-io/okeru#readme"
+    },
+    "version": "0.1.0-alpha.4",
+    "updatedAt": "2026-12-27T04:03:19.531Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -50435,7 +50631,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5640
+    "weeklyDownloads": 6801
   },
   {
     "name": "@omniaura/solid-pulse",
@@ -50474,7 +50670,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5665
+    "weeklyDownloads": 7626
   },
   {
     "name": "@omochice/unplugin-excel",
@@ -50537,7 +50733,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36
+    "weeklyDownloads": 2
   },
   {
     "name": "@one-public/vite-plugin-qiankun-lite",
@@ -50655,7 +50851,7 @@
         "reason": "Only supports Vite"
       }
     },
-    "weeklyDownloads": 47
+    "weeklyDownloads": 4
   },
   {
     "name": "@onlay/app",
@@ -50823,7 +51019,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1184
+    "weeklyDownloads": 356
   },
   {
     "name": "@op_chen/vite-plugin-vue-inspector",
@@ -51281,8 +51477,8 @@
       "repository": "https://github.com/Open-Tech-Foundation/afw",
       "homepage": "https://afw.opentechf.org/docs"
     },
-    "version": "0.14.0",
-    "updatedAt": "2026-12-25T06:03:01.621Z",
+    "version": "0.15.0",
+    "updatedAt": "2026-12-26T16:40:53.176Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -51295,7 +51491,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 435
+    "weeklyDownloads": 852
   },
   {
     "name": "@opentiny/unplugin-tiny-vue",
@@ -51956,7 +52152,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 97
+    "weeklyDownloads": 48
   },
   {
     "name": "@outray/vite",
@@ -52414,7 +52610,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 158
+    "weeklyDownloads": 421
   },
   {
     "name": "@oyxiao/rollup-plugin-image-files",
@@ -52470,7 +52666,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14
+    "weeklyDownloads": 4
   },
   {
     "name": "@pact-toolbox/unplugin",
@@ -53525,7 +53721,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 512
+    "weeklyDownloads": 2263
   },
   {
     "name": "@penx/vite-plugin-remix-router",
@@ -54283,8 +54479,8 @@
       "repository": "https://github.com/pithyx/pithyx",
       "homepage": "https://github.com/pithyx/pithyx/tree/dev/packages/cli#readme"
     },
-    "version": "2.2.0",
-    "updatedAt": "2026-10-31T11:36:25.925Z",
+    "version": "2.3.0",
+    "updatedAt": "2026-12-26T22:50:06.131Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -54297,7 +54493,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 133
+    "weeklyDownloads": 28
   },
   {
     "name": "@pitlane/assets",
@@ -54330,7 +54526,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7600
+    "weeklyDownloads": 8249
   },
   {
     "name": "@pitlane/vite-plugin-fetch-server",
@@ -54361,7 +54557,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7411
+    "weeklyDownloads": 9024
   },
   {
     "name": "@pitlane/vite-plugin-remix",
@@ -54391,7 +54587,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7449
+    "weeklyDownloads": 9058
   },
   {
     "name": "@pixelmatters/markup-plugin",
@@ -55491,7 +55687,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 521
   },
   {
     "name": "@pointcut/unplugin",
@@ -55950,7 +56146,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 93
+    "weeklyDownloads": 14
   },
   {
     "name": "@postview/vite-plugin",
@@ -56182,7 +56378,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5543
+    "weeklyDownloads": 5545
   },
   {
     "name": "@prantlf/rollup-plugin-serve",
@@ -56212,7 +56408,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 247
   },
   {
     "name": "@pratik242/cloak-js",
@@ -56294,8 +56490,8 @@
       "repository": "https://github.com/soluml/pre.style",
       "homepage": "https://pre.style"
     },
-    "version": "3.1.0-alpha.19",
-    "updatedAt": "2026-12-23T23:10:58.815Z",
+    "version": "3.1.0-beta.0",
+    "updatedAt": "2026-12-26T21:30:38.511Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -56308,7 +56504,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 417
+    "weeklyDownloads": 813
   },
   {
     "name": "@preact/preset-vite",
@@ -56339,7 +56535,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1408348
+    "weeklyDownloads": 1381102
   },
   {
     "name": "@preact/signals-agent-vite",
@@ -56491,8 +56687,8 @@
       "repository": "https://github.com/cynch-me/probara-sdk",
       "homepage": "https://github.com/cynch-me/probara-sdk#readme"
     },
-    "version": "0.3.2",
-    "updatedAt": "2026-12-26T07:58:33.142Z",
+    "version": "0.3.3",
+    "updatedAt": "2026-12-26T20:55:34.707Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -56522,8 +56718,8 @@
       "repository": "https://github.com/cynch-me/probara-sdk",
       "homepage": "https://github.com/cynch-me/probara-sdk#readme"
     },
-    "version": "0.3.2",
-    "updatedAt": "2026-12-26T07:58:32.659Z",
+    "version": "0.3.3",
+    "updatedAt": "2026-12-26T20:54:13.572Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -56743,8 +56939,8 @@
       "repository": "https://github.com/Pantheon-Labs-Inc/Pulse",
       "homepage": "https://pulsehq.dev"
     },
-    "version": "0.1.0",
-    "updatedAt": "2026-12-11T22:53:17.519Z",
+    "version": "0.2.0",
+    "updatedAt": "2026-12-26T19:46:21.072Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -56757,7 +56953,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 6
   },
   {
     "name": "@pulsec/vite",
@@ -56776,8 +56972,8 @@
       "repository": "https://github.com/t-k/pulsec",
       "homepage": "https://github.com/t-k/pulsec#readme"
     },
-    "version": "0.3.27",
-    "updatedAt": "2026-12-25T19:30:53.974Z",
+    "version": "0.3.30",
+    "updatedAt": "2026-12-27T01:38:29.387Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -56790,7 +56986,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4358
+    "weeklyDownloads": 4090
   },
   {
     "name": "@purejsimage/vite",
@@ -56849,8 +57045,8 @@
       "repository": "https://github.com/PurrNet/Cheetah",
       "homepage": "https://purrnet.dev/docs/cheetah/three-js"
     },
-    "version": "0.50.0",
-    "updatedAt": "2026-12-26T03:29:48.862Z",
+    "version": "0.52.0",
+    "updatedAt": "2026-12-27T01:35:05.548Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -56863,7 +57059,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6696
+    "weeklyDownloads": 7032
   },
   {
     "name": "@push-based/vite-plugin-ngp",
@@ -56881,8 +57077,8 @@
       "repository": "https://github.com/push-based/vite-plugin-ngp",
       "homepage": "https://push-based.github.io/vite-plugin-ngp/"
     },
-    "version": "22.3.3",
-    "updatedAt": "2026-12-23T16:58:54.864Z",
+    "version": "22.3.4",
+    "updatedAt": "2026-12-26T11:33:25.378Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -56895,7 +57091,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1734
+    "weeklyDownloads": 2552
   },
   {
     "name": "@pyrologic/rollup-plugin",
@@ -57478,7 +57674,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 150
+    "weeklyDownloads": 33
   },
   {
     "name": "@qubit-ltd/vite-plugin-babel",
@@ -58293,7 +58489,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1517
+    "weeklyDownloads": 204
   },
   {
     "name": "@react-code-finder/vite",
@@ -58467,7 +58663,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 4712020
+    "weeklyDownloads": 4543308
   },
   {
     "name": "@react-signal-compiler/vite",
@@ -58565,7 +58761,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 3
   },
   {
     "name": "@reactre/plugin",
@@ -58864,7 +59060,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 442
+    "weeklyDownloads": 303
   },
   {
     "name": "@redux-saga/unplugin",
@@ -59133,7 +59329,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 128
+    "weeklyDownloads": 2
   },
   {
     "name": "@rep-protocol/vite",
@@ -59167,7 +59363,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50
+    "weeklyDownloads": 1
   },
   {
     "name": "@repetere/rollup-plugin-node-builtins",
@@ -59323,7 +59519,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 6799
+    "weeklyDownloads": 7386
   },
   {
     "name": "@reticlehq/vite-plugin",
@@ -59353,7 +59549,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10704
+    "weeklyDownloads": 10016
   },
   {
     "name": "@retrigger/core",
@@ -59701,7 +59897,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 390
   },
   {
     "name": "@ritualdev-lab/vite-plugin-poly",
@@ -59824,8 +60020,8 @@
       "repository": "https://github.com/rivi-software/tools",
       "homepage": "https://github.com/rivi-software/tools/tree/main/packages/posthog-tanstack-start#readme"
     },
-    "version": "2.1.0",
-    "updatedAt": "2026-12-21T04:24:59.444Z",
+    "version": "2.2.0",
+    "updatedAt": "2026-12-26T12:11:36.639Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -59838,7 +60034,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5373
+    "weeklyDownloads": 6999
   },
   {
     "name": "@rivi-software/vite-plugin-zod-jitless",
@@ -60765,7 +60961,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 492
+    "weeklyDownloads": 253
   },
   {
     "name": "@rollup-extras/plugin-copy",
@@ -60880,7 +61076,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 253
+    "weeklyDownloads": 19
   },
   {
     "name": "@rollup-extras/plugin-mangle",
@@ -60941,7 +61137,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 48
+    "weeklyDownloads": 1
   },
   {
     "name": "@rollup-extras/plugin-script-loader",
@@ -61033,7 +61229,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 63
+    "weeklyDownloads": 10
   },
   {
     "name": "@rollup-extras/plugin-strip-comments",
@@ -61096,7 +61292,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7059978
+    "weeklyDownloads": 6648609
   },
   {
     "name": "@rollup/plugin-auto-install",
@@ -61161,7 +61357,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14873946
+    "weeklyDownloads": 15046476
   },
   {
     "name": "@rollup/plugin-beep",
@@ -61224,7 +61420,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 44731
+    "weeklyDownloads": 45930
   },
   {
     "name": "@rollup/plugin-commonjs",
@@ -61318,7 +61514,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29562
+    "weeklyDownloads": 29338
   },
   {
     "name": "@rollup/plugin-dynamic-import-vars",
@@ -61354,7 +61550,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 473674
+    "weeklyDownloads": 411332
   },
   {
     "name": "@rollup/plugin-eslint",
@@ -61452,7 +61648,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 203212
+    "weeklyDownloads": 173154
   },
   {
     "name": "@rollup/plugin-html",
@@ -61483,7 +61679,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 55274
+    "weeklyDownloads": 47566
   },
   {
     "name": "@rollup/plugin-image",
@@ -61514,7 +61710,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1822583
+    "weeklyDownloads": 1615565
   },
   {
     "name": "@rollup/plugin-inject",
@@ -61547,7 +61743,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6866592
+    "weeklyDownloads": 6478188
   },
   {
     "name": "@rollup/plugin-json",
@@ -61642,7 +61838,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 43104
+    "weeklyDownloads": 39431
   },
   {
     "name": "@rollup/plugin-node-resolve",
@@ -61674,7 +61870,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27035390
+    "weeklyDownloads": 26403602
   },
   {
     "name": "@rollup/plugin-replace",
@@ -61768,7 +61964,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 126008
+    "weeklyDownloads": 115715
   },
   {
     "name": "@rollup/plugin-sucrase",
@@ -61801,7 +61997,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 92696
+    "weeklyDownloads": 80043
   },
   {
     "name": "@rollup/plugin-swc",
@@ -61834,7 +62030,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 128525
+    "weeklyDownloads": 118087
   },
   {
     "name": "@rollup/plugin-terser",
@@ -61867,7 +62063,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14800976
+    "weeklyDownloads": 14426421
   },
   {
     "name": "@rollup/plugin-typescript",
@@ -61898,7 +62094,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 3998804
+    "weeklyDownloads": 3569555
   },
   {
     "name": "@rollup/plugin-url",
@@ -61928,7 +62124,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 443642
+    "weeklyDownloads": 389212
   },
   {
     "name": "@rollup/plugin-virtual",
@@ -61996,7 +62192,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 144174
+    "weeklyDownloads": 130061
   },
   {
     "name": "@rollup/plugin-yaml",
@@ -62026,7 +62222,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1509334
+    "weeklyDownloads": 1428347
   },
   {
     "name": "@romansmolka/vite-plugin-svg-icons",
@@ -62284,8 +62480,8 @@
       "repository": "https://github.com/rsc-kit/rsc-kit",
       "homepage": "https://rsc-kit.dev"
     },
-    "version": "0.72.2",
-    "updatedAt": "2026-12-25T12:07:17.469Z",
+    "version": "0.75.0",
+    "updatedAt": "2026-12-27T03:30:49.302Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -62298,7 +62494,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5276
+    "weeklyDownloads": 4900
   },
   {
     "name": "@rsddwqy/plugin-web-update-notification-vite",
@@ -62424,7 +62620,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1635
+    "weeklyDownloads": 3103
   },
   {
     "name": "@rsvelte/vite-plugin-svelte-native",
@@ -62454,7 +62650,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1752
+    "weeklyDownloads": 5115
   },
   {
     "name": "@ruan-cat/vite-plugin-ts-alias",
@@ -62586,8 +62782,8 @@
       "repository": "https://github.com/hunzhiwange/ruejs",
       "homepage": "https://github.com/hunzhiwange/ruejs/tree/main/packages/rue-rsc#readme"
     },
-    "version": "0.9.26",
-    "updatedAt": "2026-12-25T11:16:19.916Z",
+    "version": "0.9.27",
+    "updatedAt": "2026-12-26T14:06:23.633Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -62600,7 +62796,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1008
+    "weeklyDownloads": 1174
   },
   {
     "name": "@ruleenginejs/rollup-plugin-rule",
@@ -62883,7 +63079,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1676
+    "weeklyDownloads": 2257
   },
   {
     "name": "@rystadenergy/spql-language-server",
@@ -62945,7 +63141,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 4
   },
   {
     "name": "@s21g/vite-plugin-compression",
@@ -62975,7 +63171,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15
+    "weeklyDownloads": 1
   },
   {
     "name": "@s3xysteak/vite-plugin-externals",
@@ -64344,7 +64540,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40
+    "weeklyDownloads": 12
   },
   {
     "name": "@sebbro/paraglide-lite",
@@ -64604,7 +64800,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 208
+    "weeklyDownloads": 9
   },
   {
     "name": "@sentineljs/cx-vite",
@@ -64679,7 +64875,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2166217
+    "weeklyDownloads": 1988656
   },
   {
     "name": "@sepoina/vitetranslate",
@@ -64884,7 +65080,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 177
+    "weeklyDownloads": 198
   },
   {
     "name": "@serogodsky/vite-plugin-checker",
@@ -65169,7 +65365,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 57099
+    "weeklyDownloads": 56696
   },
   {
     "name": "@seyoon20087/rollup-plugin-swc-minify",
@@ -65739,6 +65935,37 @@
     "weeklyDownloads": 20
   },
   {
+    "name": "@siberiacancode/design",
+    "description": "Inspect Figma documents and export layers to HTML, React and Vue",
+    "keywords": [
+      "figma",
+      "design",
+      "codegen",
+      "react",
+      "vue",
+      "vite-plugin"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@siberiacancode/design",
+      "repository": "https://github.com/siberiacancode/core",
+      "homepage": "https://github.com/siberiacancode/core"
+    },
+    "version": "1.3.0",
+    "updatedAt": "2026-12-26T17:52:07.528Z",
+    "compatibility": {
+      "vite": {
+        "type": "unknown"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 1036
+  },
+  {
     "name": "@siberiacancode/testids",
     "description": "Generate, validate and audit data-testid constants from a single yaml schema",
     "keywords": [
@@ -65768,7 +65995,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 13
+    "weeklyDownloads": 11
   },
   {
     "name": "@sigmaui-kit/unplugin-stylex",
@@ -66089,7 +66316,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 48
+    "weeklyDownloads": 4
   },
   {
     "name": "@simple-module-py/vite-plugin",
@@ -66333,7 +66560,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 316
+    "weeklyDownloads": 127
   },
   {
     "name": "@skillit/vitepress",
@@ -67198,8 +67425,8 @@
       "repository": "https://github.com/refracts-systems/tiga",
       "homepage": "https://github.com/refracts-systems/tiga/tree/main/packages/vite#readme"
     },
-    "version": "0.2.2",
-    "updatedAt": "2026-12-25T04:12:04.146Z",
+    "version": "0.3.0",
+    "updatedAt": "2026-12-27T04:26:18.858Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -67212,7 +67439,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 732
+    "weeklyDownloads": 1181
   },
   {
     "name": "@solidifront/vite-plugin-generate-shopify-locales",
@@ -67307,7 +67534,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 70
+    "weeklyDownloads": 18
   },
   {
     "name": "@sometttt/vite-plugin-deploy-archive",
@@ -67370,7 +67597,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 272
+    "weeklyDownloads": 50
   },
   {
     "name": "@soroush.tech/vite-plugin-msw-server",
@@ -67595,7 +67822,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 3
   },
   {
     "name": "@spiriit/vite-plugin-svg-spritemap",
@@ -68483,7 +68710,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 96
+    "weeklyDownloads": 11
   },
   {
     "name": "@std4453/rollup-plugin-typescript2",
@@ -68795,7 +69022,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 210
+    "weeklyDownloads": 22
   },
   {
     "name": "@stephansama/vite-devtools-tailwind-debug-screens",
@@ -68865,7 +69092,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 132
+    "weeklyDownloads": 293
   },
   {
     "name": "@stet-css/vite",
@@ -68937,7 +69164,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 8
   },
   {
     "name": "@stevenkhalife/vite-plugin",
@@ -69090,8 +69317,8 @@
       "repository": "https://github.com/SampleUserD/Stillflow.Engine-Compiler",
       "homepage": "https://github.com/SampleUserD/Stillflow.Engine-Compiler#readme"
     },
-    "version": "0.1.0",
-    "updatedAt": "2026-12-26T06:58:06.967Z",
+    "version": "0.1.3",
+    "updatedAt": "2026-12-26T19:35:53.170Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -69137,8 +69364,8 @@
       "repository": "https://github.com/SegaraRai/stillwind",
       "homepage": "https://stillwind.dev"
     },
-    "version": "0.19.0",
-    "updatedAt": "2026-12-25T13:52:00.061Z",
+    "version": "0.20.0",
+    "updatedAt": "2026-12-27T04:09:03.041Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -69151,7 +69378,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1346
+    "weeklyDownloads": 1582
   },
   {
     "name": "@storipress/vite-plugin-sentry",
@@ -69896,7 +70123,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 623914
+    "weeklyDownloads": 623609
   },
   {
     "name": "@stylexswc/rollup-plugin",
@@ -70071,7 +70298,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 4
   },
   {
     "name": "@sugarcube-sh/vite",
@@ -70288,7 +70515,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6874
+    "weeklyDownloads": 6453
   },
   {
     "name": "@superblocksteam/vite-plugin-file-sync-ephemeral",
@@ -70755,8 +70982,8 @@
       "repository": "https://github.com/oekazuma/svelte-vitals",
       "homepage": "https://github.com/oekazuma/svelte-vitals#readme"
     },
-    "version": "0.60.0",
-    "updatedAt": "2026-12-26T02:45:00.147Z",
+    "version": "0.61.0",
+    "updatedAt": "2026-12-26T18:33:52.061Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -70769,7 +70996,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 819
+    "weeklyDownloads": 817
   },
   {
     "name": "@sveltejs/vite-devtools-svelte",
@@ -70801,7 +71028,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 47358
+    "weeklyDownloads": 48414
   },
   {
     "name": "@sveltejs/vite-plugin-svelte",
@@ -70831,7 +71058,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7726710
+    "weeklyDownloads": 7905704
   },
   {
     "name": "@sveltejs/vite-plugin-svelte-inspector",
@@ -70861,7 +71088,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2665997
+    "weeklyDownloads": 2559094
   },
   {
     "name": "@sveltek/rehype-highlight",
@@ -70941,7 +71168,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39
+    "weeklyDownloads": 5
   },
   {
     "name": "@sveltek/remark-reading-stats",
@@ -71188,7 +71415,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 721184
+    "weeklyDownloads": 620033
   },
   {
     "name": "@svgx/vite-plugin-qwik",
@@ -71732,7 +71959,7 @@
         "versions": "^1.2.0"
       }
     },
-    "weeklyDownloads": 156
+    "weeklyDownloads": 183
   },
   {
     "name": "@syyfe/vite-plugin-cos",
@@ -71805,11 +72032,11 @@
     ],
     "links": {
       "npm": "https://npmx.dev/package/@tactiql/vite-plugin",
-      "repository": "https://github.com/JoviDeCroock/NoGQL",
-      "homepage": "https://github.com/JoviDeCroock/NoGQL#readme"
+      "repository": "https://github.com/JoviDeCroock/TactiQL",
+      "homepage": "https://github.com/JoviDeCroock/TactiQL#readme"
     },
-    "version": "0.1.0",
-    "updatedAt": "2026-12-24T11:02:07.566Z",
+    "version": "0.1.1",
+    "updatedAt": "2026-12-26T09:37:33.614Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -71822,7 +72049,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 289
   },
   {
     "name": "@tailcloak/vite",
@@ -72426,7 +72653,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 245
+    "weeklyDownloads": 6
   },
   {
     "name": "@tekclaw/vix-electron",
@@ -72694,7 +72921,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 473
+    "weeklyDownloads": 268
   },
   {
     "name": "@teskon/vite-plugin-ejs-engine",
@@ -72756,7 +72983,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 167
+    "weeklyDownloads": 51
   },
   {
     "name": "@test328932/test328933",
@@ -73360,8 +73587,8 @@
       "repository": "https://github.com/tiaforge/sinter",
       "homepage": "https://github.com/tiaforge/sinter#readme"
     },
-    "version": "0.26.1",
-    "updatedAt": "2026-12-25T13:58:15.757Z",
+    "version": "0.26.2",
+    "updatedAt": "2026-12-26T19:17:29.374Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -73374,7 +73601,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 568
+    "weeklyDownloads": 893
   },
   {
     "name": "@tianqiubiao/vite-plugin-vue-intl",
@@ -74658,7 +74885,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 94
+    "weeklyDownloads": 22
   },
   {
     "name": "@tourmind-frontend/monitor-plugin-vite",
@@ -75054,7 +75281,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 13
   },
   {
     "name": "@troggy/vite-plugin-nunjucks",
@@ -75226,8 +75453,8 @@
       "repository": "https://github.com/trywink/wink-sdk",
       "homepage": "https://trywink.dev"
     },
-    "version": "0.1.0",
-    "updatedAt": "2026-12-25T19:14:27.509Z",
+    "version": "0.1.1",
+    "updatedAt": "2026-12-26T08:43:34.515Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -75239,7 +75466,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 218
   },
   {
     "name": "@ts-capture/vite",
@@ -75460,7 +75687,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29916
+    "weeklyDownloads": 34198
   },
   {
     "name": "@tu-lang/vite",
@@ -75491,7 +75718,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39
+    "weeklyDownloads": 0
   },
   {
     "name": "@tuanpham-barrel/vite-plugin-shopify",
@@ -75799,7 +76026,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 49
+    "weeklyDownloads": 25
   },
   {
     "name": "@twirapp/vite-plugin-svg-spritemap",
@@ -76049,7 +76276,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 177
+    "weeklyDownloads": 234
   },
   {
     "name": "@tys/vite-plugin-vue-page-route",
@@ -76140,7 +76367,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58
+    "weeklyDownloads": 8
   },
   {
     "name": "@ubiquitoustech/vite-plugin-ssr",
@@ -76576,7 +76803,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 98
+    "weeklyDownloads": 40
   },
   {
     "name": "@ulab/mvp",
@@ -76897,7 +77124,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 395
+    "weeklyDownloads": 313
   },
   {
     "name": "@unbase-app/vite",
@@ -76931,7 +77158,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 380
+    "weeklyDownloads": 260
   },
   {
     "name": "@underglass/css-compiler",
@@ -76981,8 +77208,8 @@
       "repository": "https://github.com/uxfront-com/unframework",
       "homepage": "https://unframework.dev"
     },
-    "version": "0.4.11",
-    "updatedAt": "2026-12-23T07:49:25.936Z",
+    "version": "0.4.13",
+    "updatedAt": "2026-12-27T06:24:05.502Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -76995,7 +77222,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1276
+    "weeklyDownloads": 1369
   },
   {
     "name": "@uni-helper/plugin-uni",
@@ -77581,7 +77808,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 297
+    "weeklyDownloads": 322
   },
   {
     "name": "@unlockable/vite-plugin-unlock",
@@ -77675,7 +77902,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 448048
+    "weeklyDownloads": 477177
   },
   {
     "name": "@unocss/vite",
@@ -77704,7 +77931,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 827827
+    "weeklyDownloads": 826392
   },
   {
     "name": "@unplugin-lit-sass/core",
@@ -77772,7 +77999,7 @@
         "versions": "^1.0.0-0"
       }
     },
-    "weeklyDownloads": 115892
+    "weeklyDownloads": 120071
   },
   {
     "name": "@unplugin-pwa/inspector",
@@ -77807,7 +78034,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 113608
+    "weeklyDownloads": 124949
   },
   {
     "name": "@unplugin-pwa/vite",
@@ -77844,7 +78071,7 @@
         "versions": "^1.0.0-0"
       }
     },
-    "weeklyDownloads": 118136
+    "weeklyDownloads": 125236
   },
   {
     "name": "@unpolyfill/vite-plugin",
@@ -78035,7 +78262,37 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 65
+    "weeklyDownloads": 16
+  },
+  {
+    "name": "@uppercut-labs/third-party-notices",
+    "description": "Write the third-party notices file an app ships from the npm packages in its bundle, its Rust crates and hand-written entries, and fail when the committed file is out of date.",
+    "keywords": [
+      "licenses",
+      "notices",
+      "third-party-notices",
+      "vite-plugin",
+      "cargo"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/@uppercut-labs/third-party-notices",
+      "repository": "https://github.com/uppercut-labs/js-kit",
+      "homepage": "https://github.com/uppercut-labs/js-kit/tree/main/packages/third-party-notices#readme"
+    },
+    "version": "1.0.1",
+    "updatedAt": "2026-12-27T02:10:43.639Z",
+    "compatibility": {
+      "vite": {
+        "type": "unknown"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
   },
   {
     "name": "@uraitakahito/rollup-plugin-copy",
@@ -78558,8 +78815,8 @@
       "repository": "https://github.com/vaebe/ccui",
       "homepage": "https://github.com/vaebe/ccui/tree/main/packages/resolver#readme"
     },
-    "version": "2.2.0",
-    "updatedAt": "2026-08-17T15:25:09.828Z",
+    "version": "3.0.0",
+    "updatedAt": "2026-12-26T11:32:31.406Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -78571,7 +78828,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 87
+    "weeklyDownloads": 11
   },
   {
     "name": "@van1s1mys/ai-router-plugin-vite",
@@ -78666,7 +78923,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 132145
+    "weeklyDownloads": 131745
   },
   {
     "name": "@vavt/component-resolver",
@@ -78944,7 +79201,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 49
+    "weeklyDownloads": 18
   },
   {
     "name": "@veno-ui/vite-plugin-icons",
@@ -79479,7 +79736,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 388189
+    "weeklyDownloads": 406775
   },
   {
     "name": "@vheemstra/vite-plugin-imagemin",
@@ -79846,7 +80103,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 264
+    "weeklyDownloads": 32
   },
   {
     "name": "@vilasone/vite-plugin-vue-mcp",
@@ -80304,8 +80561,8 @@
       "repository": "https://github.com/visulima/packem",
       "homepage": "https://github.com/visulima/packem/tree/main/packages/rollup-plugin-css"
     },
-    "version": "3.0.8",
-    "updatedAt": "2026-12-24T08:20:36.110Z",
+    "version": "3.0.9",
+    "updatedAt": "2026-12-27T02:32:53.906Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -80318,7 +80575,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23147
+    "weeklyDownloads": 23650
   },
   {
     "name": "@visulima/vite-overlay",
@@ -80401,8 +80658,8 @@
       "repository": "https://github.com/vitarx-lib/plugin-vite",
       "homepage": "https://github.com/vitarx-lib/plugin-vite#readme"
     },
-    "version": "1.0.12",
-    "updatedAt": "2026-12-11T03:19:24.843Z",
+    "version": "1.0.13",
+    "updatedAt": "2026-12-26T18:32:10.077Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -80415,7 +80672,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 74
+    "weeklyDownloads": 60
   },
   {
     "name": "@vite-asset-manager/core",
@@ -80444,7 +80701,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 280
+    "weeklyDownloads": 96
   },
   {
     "name": "@vite-cms/content",
@@ -80921,7 +81178,7 @@
         "versions": "^1.0.0-0"
       }
     },
-    "weeklyDownloads": 34656
+    "weeklyDownloads": 33829
   },
   {
     "name": "@vite-pwa/remix",
@@ -80952,7 +81209,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4321
+    "weeklyDownloads": 2782
   },
   {
     "name": "@vite-tts/plugin",
@@ -81052,7 +81309,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1208
+    "weeklyDownloads": 29
   },
   {
     "name": "@viteauto/plugin-seo",
@@ -81115,7 +81372,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 782233
+    "weeklyDownloads": 692574
   },
   {
     "name": "@vitejs/plugin-basic-ssl",
@@ -81158,7 +81415,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 8304678
+    "weeklyDownloads": 7602849
   },
   {
     "name": "@vitejs/plugin-legacy",
@@ -81201,7 +81458,7 @@
         "reason": "Only supports Vite"
       }
     },
-    "weeklyDownloads": 806188
+    "weeklyDownloads": 751216
   },
   {
     "name": "@vitejs/plugin-react",
@@ -81247,7 +81504,7 @@
         "note": "You can use Rolldown's built-in feature directly."
       }
     },
-    "weeklyDownloads": 156253445
+    "weeklyDownloads": 152006295
   },
   {
     "name": "@vitejs/plugin-react-oxc",
@@ -81279,7 +81536,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 17313
+    "weeklyDownloads": 17222
   },
   {
     "name": "@vitejs/plugin-react-swc",
@@ -81311,7 +81568,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10552590
+    "weeklyDownloads": 10004606
   },
   {
     "name": "@vitejs/plugin-rsc",
@@ -81355,7 +81612,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 4087973
+    "weeklyDownloads": 4051099
   },
   {
     "name": "@vitejs/plugin-vue",
@@ -81397,7 +81654,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 16522715
+    "weeklyDownloads": 15800291
   },
   {
     "name": "@vitejs/plugin-vue-jsx",
@@ -81439,7 +81696,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 4686402
+    "weeklyDownloads": 4566383
   },
   {
     "name": "@vitjs/vit",
@@ -82014,7 +82271,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 114
+    "weeklyDownloads": 5
   },
   {
     "name": "@vizejs/musea-nuxt",
@@ -82082,7 +82339,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23929
+    "weeklyDownloads": 27855
   },
   {
     "name": "@vizejs/vite-plugin-musea",
@@ -82329,7 +82586,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 87
+    "weeklyDownloads": 11
   },
   {
     "name": "@volpe/svelte-compound",
@@ -82478,7 +82735,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36
+    "weeklyDownloads": 10
   },
   {
     "name": "@voxfold/vite",
@@ -82735,7 +82992,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36795
+    "weeklyDownloads": 35873
   },
   {
     "name": "@vue-macros/define-models",
@@ -82768,7 +83025,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38792
+    "weeklyDownloads": 35977
   },
   {
     "name": "@vue-macros/define-prop",
@@ -82801,7 +83058,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38737
+    "weeklyDownloads": 36867
   },
   {
     "name": "@vue-macros/define-props",
@@ -82834,7 +83091,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39882
+    "weeklyDownloads": 38949
   },
   {
     "name": "@vue-macros/define-props-refs",
@@ -82867,7 +83124,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39303
+    "weeklyDownloads": 37379
   },
   {
     "name": "@vue-macros/define-render",
@@ -82900,7 +83157,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40958
+    "weeklyDownloads": 39105
   },
   {
     "name": "@vue-macros/define-slots",
@@ -82933,7 +83190,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39323
+    "weeklyDownloads": 36617
   },
   {
     "name": "@vue-macros/define-stylex",
@@ -82966,7 +83223,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 34036
+    "weeklyDownloads": 31811
   },
   {
     "name": "@vue-macros/export-expose",
@@ -83032,7 +83289,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39240
+    "weeklyDownloads": 37361
   },
   {
     "name": "@vue-macros/export-render",
@@ -83065,7 +83322,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37918
+    "weeklyDownloads": 36086
   },
   {
     "name": "@vue-macros/hoist-static",
@@ -83098,7 +83355,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40719
+    "weeklyDownloads": 38939
   },
   {
     "name": "@vue-macros/jsx-directive",
@@ -83131,7 +83388,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38267
+    "weeklyDownloads": 36522
   },
   {
     "name": "@vue-macros/named-template",
@@ -83164,7 +83421,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37618
+    "weeklyDownloads": 36698
   },
   {
     "name": "@vue-macros/reactivity-transform",
@@ -83197,7 +83454,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 45553
+    "weeklyDownloads": 45157
   },
   {
     "name": "@vue-macros/script-lang",
@@ -83263,7 +83520,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39296
+    "weeklyDownloads": 36530
   },
   {
     "name": "@vue-macros/setup-component",
@@ -83331,7 +83588,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40718
+    "weeklyDownloads": 38933
   },
   {
     "name": "@vue-macros/short-emits",
@@ -83666,7 +83923,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 142
+    "weeklyDownloads": 14
   },
   {
     "name": "@vuelume/vite-plugin",
@@ -83794,7 +84051,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 21464
+    "weeklyDownloads": 19354
   },
   {
     "name": "@vuetify/vite-ssg",
@@ -83952,7 +84209,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 508
+    "weeklyDownloads": 992
   },
   {
     "name": "@w3scribe/vfont",
@@ -84349,7 +84606,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 4
   },
   {
     "name": "@waynevanson/vite-plugin-cargo",
@@ -84506,7 +84763,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36
+    "weeklyDownloads": 10
   },
   {
     "name": "@web-baseline/vite-plugin-vue-style-layer",
@@ -84688,7 +84945,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15586
+    "weeklyDownloads": 14569
   },
   {
     "name": "@web2paper/vite-plugin-custom-index",
@@ -85311,7 +85568,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37
+    "weeklyDownloads": 5
   },
   {
     "name": "@widget-js/vite-plugin-widget",
@@ -85369,7 +85626,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 81
+    "weeklyDownloads": 19
   },
   {
     "name": "@wim.deblauwe/vite-plugin-spring-boot",
@@ -86241,7 +86498,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 6
   },
   {
     "name": "@wuipkg/vite-plugin-sri",
@@ -86309,7 +86566,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 292
+    "weeklyDownloads": 159
   },
   {
     "name": "@wyatex/unplugin-auto-import",
@@ -86823,7 +87080,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 234
+    "weeklyDownloads": 552
   },
   {
     "name": "@xieyezi/auto-import",
@@ -87268,7 +87525,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 5
   },
   {
     "name": "@xtail/unplugin",
@@ -87539,7 +87796,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 129
+    "weeklyDownloads": 42
   },
   {
     "name": "@xtail/unplugin-vue3-el",
@@ -88464,7 +88721,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 478
+    "weeklyDownloads": 191
   },
   {
     "name": "@yarlson/arc",
@@ -88530,7 +88787,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 6
   },
   {
     "name": "@yfwz100/rollup-plugin-smart-asset",
@@ -88857,7 +89114,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 407
+    "weeklyDownloads": 48
   },
   {
     "name": "@yogibaba/vite-plugin-mock-dev-server",
@@ -89422,7 +89679,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 12
   },
   {
     "name": "@yworks/optimizer",
@@ -89689,7 +89946,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 52
+    "weeklyDownloads": 12
   },
   {
     "name": "@zdmin/ara-unplugin",
@@ -90123,7 +90380,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 416
+    "weeklyDownloads": 135
   },
   {
     "name": "@zessjs/vite-plugin",
@@ -90189,7 +90446,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37
+    "weeklyDownloads": 13
   },
   {
     "name": "@zhaojjiang/vite-plugin-eruda",
@@ -90499,7 +90756,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 7
   },
   {
     "name": "@zikojs/vite-jsx",
@@ -90536,7 +90793,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 33
+    "weeklyDownloads": 9
   },
   {
     "name": "@zikojs/vite-plugin-jsx",
@@ -91187,7 +91444,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 44
+    "weeklyDownloads": 7
   },
   {
     "name": "access-guard",
@@ -91409,7 +91666,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 46
+    "weeklyDownloads": 15
   },
   {
     "name": "agent-output-optimizer",
@@ -91443,7 +91700,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 51
+    "weeklyDownloads": 13
   },
   {
     "name": "agent-source-locator",
@@ -91581,7 +91838,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 9
   },
   {
     "name": "ai-debug-pins",
@@ -91649,7 +91906,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 98
+    "weeklyDownloads": 7
   },
   {
     "name": "alkarartech-tagger",
@@ -92551,7 +92808,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 447
+    "weeklyDownloads": 179
   },
   {
     "name": "before-after-compare",
@@ -92905,7 +93162,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 196
+    "weeklyDownloads": 36
   },
   {
     "name": "bini-overlay",
@@ -92946,7 +93203,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 581
+    "weeklyDownloads": 105
   },
   {
     "name": "bini-router",
@@ -93073,8 +93330,8 @@
       "repository": "https://github.com/qybaihe/bla",
       "homepage": "https://bla.tools"
     },
-    "version": "3.13.1",
-    "updatedAt": "2026-12-24T15:34:56.596Z",
+    "version": "3.14.0",
+    "updatedAt": "2026-12-26T14:59:58.991Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -93158,7 +93415,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 174964
+    "weeklyDownloads": 165151
   },
   {
     "name": "boot-unplugin",
@@ -93775,7 +94032,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 88
+    "weeklyDownloads": 34
   },
   {
     "name": "catom",
@@ -93807,7 +94064,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 456
+    "weeklyDownloads": 18
   },
   {
     "name": "causescope",
@@ -94065,8 +94322,8 @@
       "repository": "https://github.com/forinda/clarusjs",
       "homepage": "https://clarusjs.com"
     },
-    "version": "0.41.0",
-    "updatedAt": "2026-12-26T03:42:20.341Z",
+    "version": "0.42.0",
+    "updatedAt": "2026-12-27T01:28:29.306Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -94079,7 +94336,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2244
+    "weeklyDownloads": 1984
   },
   {
     "name": "class-manager",
@@ -94537,7 +94794,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 77
+    "weeklyDownloads": 7
   },
   {
     "name": "compilecat",
@@ -94603,7 +94860,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1341
+    "weeklyDownloads": 653
   },
   {
     "name": "component-tagger",
@@ -94678,8 +94935,8 @@
       "repository": "https://github.com/ahmadnathanfirdaus/compose-typescript",
       "homepage": "https://ahmadnathanfirdaus.github.io/compose-typescript/"
     },
-    "version": "0.1.1",
-    "updatedAt": "2026-12-25T23:53:16.323Z",
+    "version": "0.2.1",
+    "updatedAt": "2026-12-26T12:02:11.725Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -94692,7 +94949,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 462
   },
   {
     "name": "compress-image-tinypng-web",
@@ -94830,7 +95087,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 672
+    "weeklyDownloads": 244
   },
   {
     "name": "contentine",
@@ -95723,7 +95980,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 212
+    "weeklyDownloads": 25
   },
   {
     "name": "css-shuffle",
@@ -96276,7 +96533,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 34
+    "weeklyDownloads": 4
   },
   {
     "name": "devv-code-vite-plugin",
@@ -96436,7 +96693,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2428
+    "weeklyDownloads": 2969
   },
   {
     "name": "dom-inspect",
@@ -96658,7 +96915,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 119
+    "weeklyDownloads": 19
   },
   {
     "name": "dopedocs",
@@ -96695,7 +96952,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 155
+    "weeklyDownloads": 39
   },
   {
     "name": "dopesheet",
@@ -96727,7 +96984,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50
+    "weeklyDownloads": 13
   },
   {
     "name": "dotenv-local",
@@ -96867,7 +97124,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 795
+    "weeklyDownloads": 474
   },
   {
     "name": "drizzle-validators",
@@ -97029,7 +97286,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 123
+    "weeklyDownloads": 249
   },
   {
     "name": "easy-react-vite-plugin",
@@ -97637,7 +97894,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 133
+    "weeklyDownloads": 21
   },
   {
     "name": "env-attr-cleaner",
@@ -97814,7 +98071,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14
+    "weeklyDownloads": 4
   },
   {
     "name": "env.style",
@@ -98241,7 +98498,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 5
   },
   {
     "name": "feima-vite-plugins",
@@ -98404,7 +98661,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58564
+    "weeklyDownloads": 56797
   },
   {
     "name": "firefox-crxjs-tmp",
@@ -98847,7 +99104,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 159
+    "weeklyDownloads": 39
   },
   {
     "name": "friday-plugin-react-swc",
@@ -99080,7 +99337,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 114
+    "weeklyDownloads": 21
   },
   {
     "name": "gas-vite-plugin",
@@ -99347,8 +99604,8 @@
       "repository": "https://github.com/kevinpbaker/gesso",
       "homepage": "https://gesso-docs.vercel.app"
     },
-    "version": "0.13.0",
-    "updatedAt": "2026-12-25T19:31:12.488Z",
+    "version": "0.14.0",
+    "updatedAt": "2026-12-26T18:37:28.612Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -99361,7 +99618,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 292
+    "weeklyDownloads": 235
   },
   {
     "name": "ghostmark",
@@ -99408,7 +99665,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 18582
+    "weeklyDownloads": 23155
   },
   {
     "name": "gitlab-flow-webpack-plugin",
@@ -100808,7 +101065,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 63
+    "weeklyDownloads": 4
   },
   {
     "name": "image-audit",
@@ -101838,7 +102095,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 54
+    "weeklyDownloads": 4
   },
   {
     "name": "jsbundling-vite-plugin",
@@ -101961,7 +102218,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 388
+    "weeklyDownloads": 430
   },
   {
     "name": "kangaroo-mobile",
@@ -101988,7 +102245,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 5
   },
   {
     "name": "kapix-vite-ssg",
@@ -102076,8 +102333,8 @@
       "repository": "https://github.com/beynar/kitop",
       "homepage": "https://kitop.beynar.workers.dev"
     },
-    "version": "0.1.9",
-    "updatedAt": "2026-12-24T20:20:09.627Z",
+    "version": "0.1.12",
+    "updatedAt": "2026-12-26T14:00:06.372Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -102089,7 +102346,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1810
+    "weeklyDownloads": 2516
   },
   {
     "name": "kitva",
@@ -102221,7 +102478,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 3
   },
   {
     "name": "kubi-source-stamp",
@@ -102464,7 +102721,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 13
+    "weeklyDownloads": 7
   },
   {
     "name": "laravel-react-internationalization",
@@ -102892,7 +103149,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 333
+    "weeklyDownloads": 234
   },
   {
     "name": "libredwg-vite-ts",
@@ -103240,7 +103497,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 121
+    "weeklyDownloads": 22
   },
   {
     "name": "logicart-vite-plugin",
@@ -103565,7 +103822,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 273
+    "weeklyDownloads": 50
   },
   {
     "name": "mailemon",
@@ -103929,8 +104186,8 @@
       "repository": "https://github.com/EyKettle/material-symbols-baseline",
       "homepage": "https://github.com/EyKettle/material-symbols-baseline#readme"
     },
-    "version": "0.2.1",
-    "updatedAt": "2026-12-25T14:52:15.694Z",
+    "version": "0.2.2",
+    "updatedAt": "2026-12-26T18:40:39.613Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -103943,7 +104200,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 733
+    "weeklyDownloads": 925
   },
   {
     "name": "mcp-views",
@@ -104017,7 +104274,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 71
+    "weeklyDownloads": 4
   },
   {
     "name": "memberzo",
@@ -104087,7 +104344,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 60
+    "weeklyDownloads": 15
   },
   {
     "name": "metadatafy",
@@ -104430,8 +104687,8 @@
       "repository": "https://github.com/mobxjs/mobx",
       "homepage": "https://mobx.js.org/"
     },
-    "version": "1.0.3",
-    "updatedAt": "2026-11-13T12:47:09.620Z",
+    "version": "1.0.4",
+    "updatedAt": "2026-12-26T10:12:44.667Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -104443,7 +104700,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 576
+    "weeklyDownloads": 388
   },
   {
     "name": "mock-replay-harness",
@@ -104589,7 +104846,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 60
+    "weeklyDownloads": 17
   },
   {
     "name": "monorepo-env",
@@ -104780,7 +105037,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 397
   },
   {
     "name": "mp-weixin-back",
@@ -105364,7 +105621,7 @@
         "versions": ">=1.0.0"
       }
     },
-    "weeklyDownloads": 244765
+    "weeklyDownloads": 229737
   },
   {
     "name": "nlite",
@@ -106073,7 +106330,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 16
+    "weeklyDownloads": 6
   },
   {
     "name": "otel-zoneless-context",
@@ -106107,7 +106364,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 6
   },
   {
     "name": "oxc-remove-attributes",
@@ -106320,7 +106577,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29
+    "weeklyDownloads": 11
   },
   {
     "name": "parallelize-webpack-unplugin",
@@ -106633,8 +106890,8 @@
       "repository": "https://github.com/chrispappas/pixelvid",
       "homepage": "https://github.com/chrispappas/pixelvid#readme"
     },
-    "version": "0.8.1",
-    "updatedAt": "2026-12-26T04:12:56.693Z",
+    "version": "0.10.0",
+    "updatedAt": "2026-12-26T13:54:26.033Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -106647,7 +106904,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 756
+    "weeklyDownloads": 735
   },
   {
     "name": "pk-annotator",
@@ -106718,22 +106975,33 @@
   },
   {
     "name": "plugblend",
-    "description": "Load and render native Blender (.blend) files directly in the browser, Three.js, and Vite — zero GLB conversion.",
+    "description": "A library and framework for loading and rendering native Blender (.blend) files directly in websites — built for 3D websites and cinematic web experiences with zero GLB conversion.",
     "keywords": [
       "blender",
       "blend",
+      "blend-file",
       "blend-loader",
       "blender-parser",
       "blender-to-web",
+      "blender-threejs",
       "threejs",
       "three-loader",
       "react-three-fiber",
+      "r3f",
       "vite",
       "vite-plugin",
       "webgl",
+      "webgl2",
       "webgpu",
       "3d-viewer",
+      "3d-website",
+      "geometry-nodes",
+      "hair-curves",
+      "openvdb",
+      "fluid-simulation",
+      "creative-coding",
       "zero-glb",
+      "no-gltf",
       "sdna",
       "web-worker",
       "typescript",
@@ -106744,8 +107012,8 @@
       "repository": "https://github.com/HighlyK/plugblend",
       "homepage": "https://highlyk.github.io/plugblend/"
     },
-    "version": "1.0.1",
-    "updatedAt": "2026-12-19T12:03:48.568Z",
+    "version": "1.1.0",
+    "updatedAt": "2026-12-26T11:17:50.939Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -106758,7 +107026,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 586
   },
   {
     "name": "plugin-image",
@@ -106860,7 +107128,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 281
+    "weeklyDownloads": 18
   },
   {
     "name": "plugin-react-swc-emotion",
@@ -106927,7 +107195,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1276
+    "weeklyDownloads": 32
   },
   {
     "name": "plugin-seo",
@@ -107142,7 +107410,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 12
   },
   {
     "name": "powerlines",
@@ -107673,7 +107941,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 142
+    "weeklyDownloads": 75
   },
   {
     "name": "rails-vite-plugin",
@@ -107933,7 +108201,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15
+    "weeklyDownloads": 6
   },
   {
     "name": "react-decor",
@@ -108272,7 +108540,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 106
+    "weeklyDownloads": 7
   },
   {
     "name": "react-legacy-compat",
@@ -109024,7 +109292,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 9
   },
   {
     "name": "refiber-vite-plugin",
@@ -109086,7 +109354,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 243
+    "weeklyDownloads": 45
   },
   {
     "name": "regexpert",
@@ -109934,7 +110202,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 13
+    "weeklyDownloads": 5
   },
   {
     "name": "rolldown-plugin-dts",
@@ -110079,8 +110347,8 @@
       "repository": "https://github.com/snovader/rolldown-plugin-inline-functions",
       "homepage": "https://github.com/snovader/rolldown-plugin-inline-functions#readme"
     },
-    "version": "0.2.0",
-    "updatedAt": "2026-12-15T19:24:56.097Z",
+    "version": "0.3.0",
+    "updatedAt": "2026-12-26T12:39:29.746Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -110090,10 +110358,10 @@
       },
       "rolldown": {
         "type": "compatible",
-        "versions": "^1.0.0"
+        "versions": "^1.6.0"
       }
     },
-    "weeklyDownloads": 783
+    "weeklyDownloads": 54
   },
   {
     "name": "rolldown-plugin-js2uc",
@@ -110279,7 +110547,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 53
+    "weeklyDownloads": 9
   },
   {
     "name": "rolldown-plugin-react-forward-ref",
@@ -110311,7 +110579,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35502
+    "weeklyDownloads": 37497
   },
   {
     "name": "rolldown-plugin-remove-export",
@@ -110329,23 +110597,24 @@
     "links": {
       "npm": "https://npmx.dev/package/rolldown-plugin-remove-export",
       "repository": "https://github.com/luthpg/rolldown-plugin-remove-export",
-      "homepage": "https://github.com/luthpg/rolldown-plugin-remove-export#readme"
+      "homepage": "https://ciderlabs.link/docs/rolldown-plugin-remove-export/"
     },
-    "version": "0.1.5",
-    "updatedAt": "2026-12-23T07:36:00.543Z",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-27T02:00:01.967Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
       },
       "rollup": {
-        "type": "unknown"
+        "type": "compatible",
+        "versions": "^4.0.0 || ^5.0.0"
       },
       "rolldown": {
         "type": "compatible",
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 285
+    "weeklyDownloads": 345
   },
   {
     "name": "rolldown-plugin-sourcemaps",
@@ -111550,7 +111819,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2591
+    "weeklyDownloads": 3339
   },
   {
     "name": "rollup-plugin-base-url",
@@ -111752,7 +112021,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 177
+    "weeklyDownloads": 322
   },
   {
     "name": "rollup-plugin-bpmnlint",
@@ -111779,7 +112048,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 6780
+    "weeklyDownloads": 6966
   },
   {
     "name": "rollup-plugin-brotli",
@@ -111894,7 +112163,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 3311
+    "weeklyDownloads": 2355
   },
   {
     "name": "rollup-plugin-build-git-version",
@@ -112348,7 +112617,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 160603
+    "weeklyDownloads": 158327
   },
   {
     "name": "rollup-plugin-bundle-stats",
@@ -112681,7 +112950,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2056
+    "weeklyDownloads": 929
   },
   {
     "name": "rollup-plugin-cjs-es",
@@ -113583,7 +113852,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 218
+    "weeklyDownloads": 63
   },
   {
     "name": "rollup-plugin-control-addin",
@@ -113736,7 +114005,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1089022
+    "weeklyDownloads": 1064889
   },
   {
     "name": "rollup-plugin-copy-any-files",
@@ -113795,7 +114064,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 144954
+    "weeklyDownloads": 118343
   },
   {
     "name": "rollup-plugin-copy-assets-to",
@@ -113968,7 +114237,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1353
+    "weeklyDownloads": 856
   },
   {
     "name": "rollup-plugin-corejs",
@@ -114002,7 +114271,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26623
+    "weeklyDownloads": 26585
   },
   {
     "name": "rollup-plugin-coverage",
@@ -114264,7 +114533,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1846
+    "weeklyDownloads": 5387
   },
   {
     "name": "rollup-plugin-css-chunks",
@@ -114384,7 +114653,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50526
+    "weeklyDownloads": 47636
   },
   {
     "name": "rollup-plugin-css-porter",
@@ -114711,7 +114980,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 150954
+    "weeklyDownloads": 136135
   },
   {
     "name": "rollup-plugin-denolint",
@@ -115113,7 +115382,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2988941
+    "weeklyDownloads": 2699182
   },
   {
     "name": "rollup-plugin-dts-bundle",
@@ -115871,7 +116140,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 76951
+    "weeklyDownloads": 69893
   },
   {
     "name": "rollup-plugin-esbuild-transform",
@@ -115931,7 +116200,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 259
+    "weeklyDownloads": 471
   },
   {
     "name": "rollup-plugin-eslint",
@@ -115960,7 +116229,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15697
+    "weeklyDownloads": 15701
   },
   {
     "name": "rollup-plugin-eslint-bundle",
@@ -116352,7 +116621,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 143812
+    "weeklyDownloads": 141673
   },
   {
     "name": "rollup-plugin-external-globals-fork",
@@ -116560,7 +116829,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1073
+    "weeklyDownloads": 808
   },
   {
     "name": "rollup-plugin-fecs",
@@ -116978,7 +117247,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 9642
+    "weeklyDownloads": 9568
   },
   {
     "name": "rollup-plugin-flow-defs",
@@ -117373,7 +117642,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 144
+    "weeklyDownloads": 23
   },
   {
     "name": "rollup-plugin-generate-html",
@@ -118108,7 +118377,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 172845
+    "weeklyDownloads": 155541
   },
   {
     "name": "rollup-plugin-handlebars",
@@ -118343,7 +118612,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 485
+    "weeklyDownloads": 285
   },
   {
     "name": "rollup-plugin-hbsidom",
@@ -119085,7 +119354,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 44182
+    "weeklyDownloads": 44491
   },
   {
     "name": "rollup-plugin-ignore-import",
@@ -119278,7 +119547,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4807
+    "weeklyDownloads": 7511
   },
   {
     "name": "rollup-plugin-image-files",
@@ -119305,7 +119574,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1124
+    "weeklyDownloads": 596
   },
   {
     "name": "rollup-plugin-image-files2",
@@ -119475,7 +119744,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7863
+    "weeklyDownloads": 8295
   },
   {
     "name": "rollup-plugin-import-attributes",
@@ -119562,7 +119831,7 @@
         "versions": "^1.2.16"
       }
     },
-    "weeklyDownloads": 277
+    "weeklyDownloads": 55
   },
   {
     "name": "rollup-plugin-import-checker",
@@ -119686,7 +119955,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 67816
+    "weeklyDownloads": 62071
   },
   {
     "name": "rollup-plugin-import-css-classes",
@@ -120025,7 +120294,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 291044
+    "weeklyDownloads": 288843
   },
   {
     "name": "rollup-plugin-import-yaml",
@@ -120737,7 +121006,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 200
+    "weeklyDownloads": 42
   },
   {
     "name": "rollup-plugin-input-alias",
@@ -121144,7 +121413,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 305
+    "weeklyDownloads": 264
   },
   {
     "name": "rollup-plugin-jso-obfuscator",
@@ -121307,7 +121576,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 89
+    "weeklyDownloads": 7
   },
   {
     "name": "rollup-plugin-jsx",
@@ -121396,7 +121665,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41352
+    "weeklyDownloads": 37006
   },
   {
     "name": "rollup-plugin-jsxbin",
@@ -122192,7 +122461,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 103603
+    "weeklyDownloads": 93675
   },
   {
     "name": "rollup-plugin-livereload-client",
@@ -122942,7 +123211,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15291
+    "weeklyDownloads": 14220
   },
   {
     "name": "rollup-plugin-minify-html-literals-cjs-rollup3",
@@ -123009,7 +123278,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 828
+    "weeklyDownloads": 530
   },
   {
     "name": "rollup-plugin-minify-html-template-literals",
@@ -123438,7 +123707,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27645
+    "weeklyDownloads": 24377
   },
   {
     "name": "rollup-plugin-mv",
@@ -123964,7 +124233,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 16754
+    "weeklyDownloads": 16739
   },
   {
     "name": "rollup-plugin-no-op",
@@ -124144,7 +124413,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 355520
+    "weeklyDownloads": 295805
   },
   {
     "name": "rollup-plugin-node-globals",
@@ -124253,7 +124522,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1879311
+    "weeklyDownloads": 1891350
   },
   {
     "name": "rollup-plugin-node-polyfills2",
@@ -124636,7 +124905,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 353
+    "weeklyDownloads": 275
   },
   {
     "name": "rollup-plugin-obfuscator",
@@ -124667,7 +124936,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 57147
+    "weeklyDownloads": 56791
   },
   {
     "name": "rollup-plugin-ograf",
@@ -125030,7 +125299,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 417
+    "weeklyDownloads": 18
   },
   {
     "name": "rollup-plugin-peer-deps-external",
@@ -125063,7 +125332,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 585368
+    "weeklyDownloads": 589471
   },
   {
     "name": "rollup-plugin-peggy",
@@ -125180,7 +125449,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37
+    "weeklyDownloads": 10
   },
   {
     "name": "rollup-plugin-pkg-generator",
@@ -125808,7 +126077,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 9885
+    "weeklyDownloads": 6944
   },
   {
     "name": "rollup-plugin-prettier",
@@ -125837,7 +126106,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 71468
+    "weeklyDownloads": 27951
   },
   {
     "name": "rollup-plugin-prettyuglify",
@@ -126215,7 +126484,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2384
+    "weeklyDownloads": 2280
   },
   {
     "name": "rollup-plugin-qiniu",
@@ -126608,7 +126877,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 571
+    "weeklyDownloads": 429
   },
   {
     "name": "rollup-plugin-regexp",
@@ -127183,7 +127452,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 74
+    "weeklyDownloads": 115
   },
   {
     "name": "rollup-plugin-resolve-url-objects",
@@ -127473,7 +127742,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29984
+    "weeklyDownloads": 25161
   },
   {
     "name": "rollup-plugin-sass-bundle",
@@ -127513,7 +127782,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 84
+    "weeklyDownloads": 11
   },
   {
     "name": "rollup-plugin-sass-module-bundler",
@@ -127611,7 +127880,7 @@
         "versions": "^1"
       }
     },
-    "weeklyDownloads": 86596
+    "weeklyDownloads": 86220
   },
   {
     "name": "rollup-plugin-script-tag",
@@ -127697,7 +127966,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 74974
+    "weeklyDownloads": 69474
   },
   {
     "name": "rollup-plugin-scss-lit",
@@ -127819,7 +128088,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 89681
+    "weeklyDownloads": 83884
   },
   {
     "name": "rollup-plugin-serve-bq",
@@ -128326,7 +128595,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12325
+    "weeklyDownloads": 10856
   },
   {
     "name": "rollup-plugin-smart-asset",
@@ -128358,7 +128627,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 18550
+    "weeklyDownloads": 17249
   },
   {
     "name": "rollup-plugin-smart-asset-lennard",
@@ -128541,7 +128810,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 442510
+    "weeklyDownloads": 415994
   },
   {
     "name": "rollup-plugin-sourcemaps2",
@@ -128572,7 +128841,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 100822
+    "weeklyDownloads": 92581
   },
   {
     "name": "rollup-plugin-sp-rest-proxy",
@@ -128958,7 +129227,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 80231
+    "weeklyDownloads": 83841
   },
   {
     "name": "rollup-plugin-string-html",
@@ -129043,7 +129312,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 244
+    "weeklyDownloads": 141
   },
   {
     "name": "rollup-plugin-strip-shebang",
@@ -129956,7 +130225,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 193
+    "weeklyDownloads": 85
   },
   {
     "name": "rollup-plugin-syntax-highlight",
@@ -130094,7 +130363,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 224
+    "weeklyDownloads": 169
   },
   {
     "name": "rollup-plugin-tailwindcss-multiple-classes",
@@ -131199,7 +131468,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1971792
+    "weeklyDownloads": 1785412
   },
   {
     "name": "rollup-plugin-typescript2-samer",
@@ -131336,7 +131605,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 95856
+    "weeklyDownloads": 90000
   },
   {
     "name": "rollup-plugin-uglify-es",
@@ -132077,7 +132346,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 32798
+    "weeklyDownloads": 30222
   },
   {
     "name": "rollup-plugin-web-worker-loader-pkg",
@@ -132264,7 +132533,7 @@
         "versions": "^1.0.0-beta.0"
       }
     },
-    "weeklyDownloads": 170900
+    "weeklyDownloads": 153859
   },
   {
     "name": "rollup-plugin-webworkify",
@@ -132888,7 +133157,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 851
+    "weeklyDownloads": 113
   },
   {
     "name": "rollup-plugin-zipdir",
@@ -133642,6 +133911,39 @@
     "weeklyDownloads": 0
   },
   {
+    "name": "screensquire",
+    "description": "An AI agent that lives in your app while you build it. Send it screenshots, clips and app state from a button on the page.",
+    "keywords": [
+      "vite-plugin",
+      "devtools",
+      "ai-agent",
+      "screenshot",
+      "claude-code",
+      "codex",
+      "agent-client-protocol"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/screensquire",
+      "repository": "https://github.com/granthulme/screensquire",
+      "homepage": "https://github.com/granthulme/screensquire#readme"
+    },
+    "version": "0.2.0",
+    "updatedAt": "2026-12-27T02:53:32.761Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": ">=5"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
     "name": "scry-client",
     "description": "A TypeScript client for Scry: typed queries against generated models, sent as the wire request the C# client sends.",
     "keywords": [
@@ -134307,7 +134609,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 9
   },
   {
     "name": "skynet-vite-plugin-svg-icons",
@@ -134587,7 +134889,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5680
+    "weeklyDownloads": 7624
   },
   {
     "name": "solobot",
@@ -134674,7 +134976,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 204682
+    "weeklyDownloads": 174542
   },
   {
     "name": "source-i18n",
@@ -134868,7 +135170,7 @@
         "reason": "Needs Vite's dev server and its transform pipeline."
       }
     },
-    "weeklyDownloads": 9514
+    "weeklyDownloads": 12487
   },
   {
     "name": "spring-vite-plugin",
@@ -135012,7 +135314,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12097
+    "weeklyDownloads": 10722
   },
   {
     "name": "squeezit",
@@ -135333,7 +135635,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 150898
+    "weeklyDownloads": 151237
   },
   {
     "name": "stimulus-vite-helpers-2",
@@ -135919,7 +136221,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 565
+    "weeklyDownloads": 16
   },
   {
     "name": "svelte-multicssclass",
@@ -135967,8 +136269,8 @@
       "repository": "https://github.com/baseballyama/svelte-shaker",
       "homepage": "https://github.com/baseballyama/svelte-shaker#readme"
     },
-    "version": "0.18.2",
-    "updatedAt": "2026-10-05T10:29:52.443Z",
+    "version": "0.19.0",
+    "updatedAt": "2026-12-27T07:15:10.066Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -135980,7 +136282,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 573
+    "weeklyDownloads": 525
   },
   {
     "name": "svelte-static-git-cms",
@@ -136074,8 +136376,8 @@
       "repository": "https://github.com/oekazuma/svelte-zukan",
       "homepage": "https://oekazuma.github.io/svelte-zukan/"
     },
-    "version": "0.17.3",
-    "updatedAt": "2026-12-11T11:04:47.937Z",
+    "version": "0.17.4",
+    "updatedAt": "2026-12-26T17:34:14.221Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -136088,7 +136390,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 73
+    "weeklyDownloads": 37
   },
   {
     "name": "sveltekit-auto-openapi",
@@ -136756,7 +137058,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 104
+    "weeklyDownloads": 294
   },
   {
     "name": "tailmantic",
@@ -137326,8 +137628,8 @@
       "repository": "https://github.com/shipmentsh/tinynext",
       "homepage": "https://tinynext.dev"
     },
-    "version": "0.2.6",
-    "updatedAt": "2026-12-16T17:39:23.050Z",
+    "version": "0.2.7",
+    "updatedAt": "2026-12-26T20:17:12.557Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -137340,7 +137642,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 357
+    "weeklyDownloads": 115
   },
   {
     "name": "tippa",
@@ -137709,7 +138011,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 225
+    "weeklyDownloads": 44
   },
   {
     "name": "ts-plugin-gleam",
@@ -138326,7 +138628,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 37
+    "weeklyDownloads": 4
   },
   {
     "name": "u1i18n-astro",
@@ -138430,7 +138732,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28
+    "weeklyDownloads": 7
   },
   {
     "name": "ue-webview-bridge-vite",
@@ -138526,7 +138828,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 45
+    "weeklyDownloads": 5
   },
   {
     "name": "ui-context-grab",
@@ -138623,7 +138925,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 113
+    "weeklyDownloads": 25
   },
   {
     "name": "uivisor",
@@ -138928,7 +139230,7 @@
         "note": "Icon picker UI is dev-only; UnoCSS preset works at build time too"
       }
     },
-    "weeklyDownloads": 128
+    "weeklyDownloads": 14
   },
   {
     "name": "unocss-postcss-webpack-plugin",
@@ -139098,7 +139400,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41
+    "weeklyDownloads": 7
   },
   {
     "name": "unplugin-alias",
@@ -139440,8 +139742,8 @@
       "repository": "https://github.com/moostjs/atscript",
       "homepage": "https://github.com/moostjs/atscript/tree/main/packages/unplugin#readme"
     },
-    "version": "0.2.61",
-    "updatedAt": "2026-12-25T15:28:19.987Z",
+    "version": "0.2.63",
+    "updatedAt": "2026-12-26T15:49:30.034Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -139453,7 +139755,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1952
+    "weeklyDownloads": 2706
   },
   {
     "name": "unplugin-attributify-to-class",
@@ -139689,7 +139991,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2142331
+    "weeklyDownloads": 2083159
   },
   {
     "name": "unplugin-auto-import-api",
@@ -139843,7 +140145,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 57
+    "weeklyDownloads": 1
   },
   {
     "name": "unplugin-auto-scoped",
@@ -140171,7 +140473,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 141
+    "weeklyDownloads": 17
   },
   {
     "name": "unplugin-build-notifier",
@@ -142022,7 +142324,7 @@
         "versions": ">=1.0.0"
       }
     },
-    "weeklyDownloads": 229
+    "weeklyDownloads": 58
   },
   {
     "name": "unplugin-drop-committed",
@@ -142054,7 +142356,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 6
   },
   {
     "name": "unplugin-dsv",
@@ -142129,7 +142431,7 @@
         "versions": "*"
       }
     },
-    "weeklyDownloads": 1965521
+    "weeklyDownloads": 1800976
   },
   {
     "name": "unplugin-dts-bundle-generator",
@@ -142196,7 +142498,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 1
   },
   {
     "name": "unplugin-dynamic-import-vars",
@@ -142260,7 +142562,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 47089
+    "weeklyDownloads": 45033
   },
   {
     "name": "unplugin-embed",
@@ -143575,7 +143877,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 94
+    "weeklyDownloads": 14
   },
   {
     "name": "unplugin-iconify-generator",
@@ -143668,20 +143970,33 @@
   },
   {
     "name": "unplugin-imagemin",
-    "description": "📦 📦 unplugin compression Image Compression plugin based on squoosh and svgo",
+    "description": "📦 High-performance universal image compression & conversion plugin powered by Squoosh (WASM), SVGO, and optional Sharp for Vite (Rolldown), Rollup, Webpack, Rspack, Esbuild, Farm, Nuxt & Astro",
     "keywords": [
       "unplugin",
       "vite",
-      "webpack",
+      "rolldown",
       "rollup",
+      "webpack",
+      "rspack",
+      "rsbuild",
       "esbuild",
-      "imagemin"
+      "farm",
+      "nuxt",
+      "astro",
+      "imagemin",
+      "squoosh",
+      "svgo",
+      "sharp",
+      "webp",
+      "avif"
     ],
     "links": {
-      "npm": "https://npmx.dev/package/unplugin-imagemin"
+      "npm": "https://npmx.dev/package/unplugin-imagemin",
+      "repository": "https://github.com/unplugin/unplugin-imagemin",
+      "homepage": "https://github.com/unplugin/unplugin-imagemin#readme"
     },
-    "version": "0.7.0",
-    "updatedAt": "2025-12-26T08:40:37.306Z",
+    "version": "0.8.1",
+    "updatedAt": "2026-12-27T03:37:15.391Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -143693,7 +144008,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2289
+    "weeklyDownloads": 1990
   },
   {
     "name": "unplugin-images",
@@ -143818,7 +144133,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 51
+    "weeklyDownloads": 10
   },
   {
     "name": "unplugin-import-defer",
@@ -144152,7 +144467,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 162
+    "weeklyDownloads": 30
   },
   {
     "name": "unplugin-inline-css",
@@ -144282,7 +144597,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38386
+    "weeklyDownloads": 36305
   },
   {
     "name": "unplugin-jsdelivr",
@@ -144599,7 +144914,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 214
+    "weeklyDownloads": 22
   },
   {
     "name": "unplugin-jsx-vue-directive",
@@ -144711,8 +145026,8 @@
       "repository": "https://github.com/cueaz/unplugin-keywords",
       "homepage": "https://github.com/cueaz/unplugin-keywords#readme"
     },
-    "version": "3.0.0",
-    "updatedAt": "2026-12-21T13:43:24.404Z",
+    "version": "3.1.0",
+    "updatedAt": "2026-12-27T07:27:33.141Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -144724,7 +145039,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 192
+    "weeklyDownloads": 289
   },
   {
     "name": "unplugin-kiss-config",
@@ -144779,8 +145094,8 @@
       "repository": "https://github.com/kubb-labs/kubb",
       "homepage": "https://kubb.dev"
     },
-    "version": "5.43.0",
-    "updatedAt": "2026-12-23T12:54:51.184Z",
+    "version": "5.44.0",
+    "updatedAt": "2026-12-26T17:11:22.678Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -144795,7 +145110,7 @@
         "versions": ">=1"
       }
     },
-    "weeklyDownloads": 134747
+    "weeklyDownloads": 121105
   },
   {
     "name": "unplugin-legacy",
@@ -144828,6 +145143,48 @@
       }
     },
     "weeklyDownloads": 7
+  },
+  {
+    "name": "unplugin-legacy-swc",
+    "description": "Fast legacy browser support for Vite, Rolldown, Rsbuild, Rspack, Webpack, Rollup, esbuild and Farm, powered by SWC Next. Options aligned with @vitejs/plugin-legacy.",
+    "keywords": [
+      "esbuild",
+      "farm",
+      "legacy",
+      "polyfills",
+      "rolldown",
+      "rollup",
+      "rsbuild",
+      "rspack",
+      "swc",
+      "swc-next",
+      "systemjs",
+      "unplugin",
+      "vite",
+      "webpack"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/unplugin-legacy-swc",
+      "repository": "https://github.com/CaiPeng1989/unplugin-legacy-swc",
+      "homepage": "https://github.com/CaiPeng1989/unplugin-legacy-swc#readme"
+    },
+    "version": "0.0.2",
+    "updatedAt": "2026-12-26T17:51:23.936Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": ">=5"
+      },
+      "rollup": {
+        "type": "compatible",
+        "versions": "^3 || ^4 || ^5"
+      },
+      "rolldown": {
+        "type": "compatible",
+        "versions": "*"
+      }
+    },
+    "weeklyDownloads": 0
   },
   {
     "name": "unplugin-lezer",
@@ -144940,7 +145297,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 108
+    "weeklyDownloads": 927
   },
   {
     "name": "unplugin-lightningcss",
@@ -145319,7 +145676,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 84488
+    "weeklyDownloads": 72368
   },
   {
     "name": "unplugin-mantine-autoload-css",
@@ -145500,7 +145857,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 291
+    "weeklyDownloads": 18
   },
   {
     "name": "unplugin-mires",
@@ -146566,7 +146923,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 84356
+    "weeklyDownloads": 73397
   },
   {
     "name": "unplugin-oxc-minifier",
@@ -146600,7 +146957,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 50
+    "weeklyDownloads": 13
   },
   {
     "name": "unplugin-pack-orchestrator",
@@ -146911,7 +147268,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28
+    "weeklyDownloads": 7
   },
   {
     "name": "unplugin-polish-tagged-templates",
@@ -147002,7 +147359,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 103
+    "weeklyDownloads": 46
   },
   {
     "name": "unplugin-posthtml",
@@ -147455,7 +147812,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 15821
+    "weeklyDownloads": 14918
   },
   {
     "name": "unplugin-react-auto-components",
@@ -148128,7 +148485,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 227357
+    "weeklyDownloads": 229102
   },
   {
     "name": "unplugin-replace",
@@ -148469,7 +148826,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14
+    "weeklyDownloads": 3
   },
   {
     "name": "unplugin-saykit",
@@ -148500,7 +148857,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 584
+    "weeklyDownloads": 150
   },
   {
     "name": "unplugin-scriptc",
@@ -149090,7 +149447,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 156
+    "weeklyDownloads": 42
   },
   {
     "name": "unplugin-strip",
@@ -149199,7 +149556,7 @@
         "versions": "^1.0.0-0"
       }
     },
-    "weeklyDownloads": 46
+    "weeklyDownloads": 8
   },
   {
     "name": "unplugin-strive-molu",
@@ -149322,7 +149679,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12428
+    "weeklyDownloads": 2653
   },
   {
     "name": "unplugin-sucrase",
@@ -150342,7 +150699,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 5
   },
   {
     "name": "unplugin-turbo-console",
@@ -150374,7 +150731,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11058
+    "weeklyDownloads": 11872
   },
   {
     "name": "unplugin-typed-css-modules",
@@ -150409,7 +150766,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1043
+    "weeklyDownloads": 1143
   },
   {
     "name": "unplugin-typedotenv",
@@ -150697,7 +151054,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 67
+    "weeklyDownloads": 1
   },
   {
     "name": "unplugin-unocss-attributify-wechat",
@@ -150819,7 +151176,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41019
+    "weeklyDownloads": 42050
   },
   {
     "name": "unplugin-unused-components",
@@ -151474,7 +151831,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 78102
+    "weeklyDownloads": 75429
   },
   {
     "name": "unplugin-vue-definename",
@@ -152070,7 +152427,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 31643
+    "weeklyDownloads": 30285
   },
   {
     "name": "unplugin-vue-markdown",
@@ -153771,7 +154128,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 135476
+    "weeklyDownloads": 136398
   },
   {
     "name": "vike-content-collection",
@@ -153920,8 +154277,8 @@
       "repository": "https://github.com/node-ecosystem/vike-lite",
       "homepage": "https://github.com/node-ecosystem/vike-lite#readme"
     },
-    "version": "1.11.3",
-    "updatedAt": "2026-07-27T13:31:34.458Z",
+    "version": "2.0.2",
+    "updatedAt": "2026-12-26T21:36:11.790Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -153934,7 +154291,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 523
+    "weeklyDownloads": 26
   },
   {
     "name": "vike-lite-svelte",
@@ -154594,7 +154951,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58
+    "weeklyDownloads": 12
   },
   {
     "name": "vite-bundle-analyzer",
@@ -154627,7 +154984,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 845361
+    "weeklyDownloads": 740318
   },
   {
     "name": "vite-bundle-stats-metrics",
@@ -154657,7 +155014,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 111
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-capacitor",
@@ -154748,7 +155105,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1421
+    "weeklyDownloads": 160
   },
   {
     "name": "vite-circular-hmr",
@@ -154969,7 +155326,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 195439
+    "weeklyDownloads": 183837
   },
   {
     "name": "vite-custom-functions-metadata",
@@ -154999,7 +155356,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 70
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-default-opt",
@@ -155729,7 +156086,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 337
+    "weeklyDownloads": 159
   },
   {
     "name": "vite-glob-stable",
@@ -156104,7 +156461,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 479996
+    "weeklyDownloads": 459618
   },
   {
     "name": "vite-img-upload",
@@ -156960,7 +157317,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 60
+    "weeklyDownloads": 7
   },
   {
     "name": "vite-mv3-sw-compile-persist",
@@ -157172,10 +157529,10 @@
     "links": {
       "npm": "https://npmx.dev/package/vite-opentelemetry-inspector",
       "repository": "https://github.com/lutejka/vite-opentelemetry-inspector",
-      "homepage": "https://github.com/lutejka/vite-opentelemetry-inspector"
+      "homepage": "https://lutejka.github.io/vite-opentelemetry-inspector"
     },
-    "version": "0.1.5",
-    "updatedAt": "2026-12-11T22:17:28.670Z",
+    "version": "0.1.6",
+    "updatedAt": "2026-12-26T18:56:28.647Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -157205,7 +157562,7 @@
         "reason": "This is a Vite DevTools plugin, not a Rolldown transform plugin."
       }
     },
-    "weeklyDownloads": 73
+    "weeklyDownloads": 64
   },
   {
     "name": "vite-optimize-persist",
@@ -157574,7 +157931,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 107
+    "weeklyDownloads": 63
   },
   {
     "name": "vite-plugin-aframe-three",
@@ -157929,7 +158286,7 @@
         "versions": "~1.3.4"
       }
     },
-    "weeklyDownloads": 721
+    "weeklyDownloads": 182
   },
   {
     "name": "vite-plugin-ai-chatbot",
@@ -158330,7 +158687,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-alias2",
@@ -159012,7 +159369,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-apimock",
@@ -159448,7 +159805,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 320
+    "weeklyDownloads": 108
   },
   {
     "name": "vite-plugin-asset-transform-cdn",
@@ -159780,7 +160137,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 242
+    "weeklyDownloads": 46
   },
   {
     "name": "vite-plugin-auto-env",
@@ -160578,7 +160935,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 327163
+    "weeklyDownloads": 309666
   },
   {
     "name": "vite-plugin-babel-import",
@@ -160663,7 +161020,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 34
+    "weeklyDownloads": 17
   },
   {
     "name": "vite-plugin-backend-full-bundle",
@@ -160857,7 +161214,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 34702
+    "weeklyDownloads": 30860
   },
   {
     "name": "vite-plugin-banner-injection",
@@ -161065,7 +161422,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 13
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-better-console",
@@ -161097,7 +161454,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-better-mock-server",
@@ -161457,7 +161814,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 75
+    "weeklyDownloads": 41
   },
   {
     "name": "vite-plugin-book",
@@ -161509,7 +161866,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 98
+    "weeklyDownloads": 13
   },
   {
     "name": "vite-plugin-boot-screen",
@@ -161893,7 +162250,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 851
+    "weeklyDownloads": 996
   },
   {
     "name": "vite-plugin-build-info-file",
@@ -161922,7 +162279,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 126
+    "weeklyDownloads": 22
   },
   {
     "name": "vite-plugin-build-meta",
@@ -162196,7 +162553,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-build-timespend",
@@ -163051,7 +163408,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 68
+    "weeklyDownloads": 16
   },
   {
     "name": "vite-plugin-cdn-link",
@@ -164182,7 +164539,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 307372
+    "weeklyDownloads": 259841
   },
   {
     "name": "vite-plugin-class-context-binding",
@@ -164384,7 +164741,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4781
+    "weeklyDownloads": 3667
   },
   {
     "name": "vite-plugin-clean-build",
@@ -164602,7 +164959,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-client-error-logger",
@@ -165020,7 +165377,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 4
   },
   {
     "name": "vite-plugin-commit-hash",
@@ -165047,7 +165404,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 155
+    "weeklyDownloads": 39
   },
   {
     "name": "vite-plugin-commit-parser",
@@ -165263,7 +165620,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-compile-sass-to-public",
@@ -165422,7 +165779,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 19
+    "weeklyDownloads": 4
   },
   {
     "name": "vite-plugin-component-tagger",
@@ -165572,7 +165929,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 631797
+    "weeklyDownloads": 637227
   },
   {
     "name": "vite-plugin-compression-rs",
@@ -165928,7 +166285,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-plugin-console-line",
@@ -166003,7 +166360,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-console-panel",
@@ -166243,7 +166600,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 8
   },
   {
     "name": "vite-plugin-convention-routes",
@@ -166281,7 +166638,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 75
+    "weeklyDownloads": 13
   },
   {
     "name": "vite-plugin-coocity",
@@ -166353,7 +166710,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 305
+    "weeklyDownloads": 467
   },
   {
     "name": "vite-plugin-copilot-dev-mcp",
@@ -166420,7 +166777,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 19800
+    "weeklyDownloads": 18095
   },
   {
     "name": "vite-plugin-copy-cesium",
@@ -166589,7 +166946,7 @@
         "reason": "The plugin works on Vite's index.html."
       }
     },
-    "weeklyDownloads": 385
+    "weeklyDownloads": 53
   },
   {
     "name": "vite-plugin-cos",
@@ -167181,7 +167538,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1054258
+    "weeklyDownloads": 965539
   },
   {
     "name": "vite-plugin-css-json-var",
@@ -167306,7 +167663,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 438
+    "weeklyDownloads": 252
   },
   {
     "name": "vite-plugin-css-prefix-auto",
@@ -167375,7 +167732,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 587
+    "weeklyDownloads": 492
   },
   {
     "name": "vite-plugin-css-style-inject",
@@ -169025,7 +169382,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 398310
+    "weeklyDownloads": 394091
   },
   {
     "name": "vite-plugin-devtools-outline",
@@ -169860,7 +170217,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 227
+    "weeklyDownloads": 103
   },
   {
     "name": "vite-plugin-domo-proxy",
@@ -170387,7 +170744,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4801301
+    "weeklyDownloads": 4307706
   },
   {
     "name": "vite-plugin-dts-build",
@@ -170425,7 +170782,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 704
+    "weeklyDownloads": 1807
   },
   {
     "name": "vite-plugin-dts-canary",
@@ -170616,7 +170973,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 130
+    "weeklyDownloads": 12
   },
   {
     "name": "vite-plugin-dynamic-prefetch",
@@ -171119,7 +171476,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 95
+    "weeklyDownloads": 16
   },
   {
     "name": "vite-plugin-electron-utility-process",
@@ -171376,7 +171733,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 39
+    "weeklyDownloads": 34
   },
   {
     "name": "vite-plugin-emit-metadata",
@@ -171551,7 +171908,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28410
+    "weeklyDownloads": 28308
   },
   {
     "name": "vite-plugin-entries-build-cache",
@@ -171820,7 +172177,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 130062
+    "weeklyDownloads": 129231
   },
   {
     "name": "vite-plugin-env-file",
@@ -172199,7 +172556,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 460884
+    "weeklyDownloads": 399889
   },
   {
     "name": "vite-plugin-envka",
@@ -172240,7 +172597,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-plugin-envloader",
@@ -172482,7 +172839,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-eslint-logger",
@@ -172643,7 +173000,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 164816
+    "weeklyDownloads": 150675
   },
   {
     "name": "vite-plugin-eslinter",
@@ -172831,7 +173188,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 101
+    "weeklyDownloads": 17
   },
   {
     "name": "vite-plugin-execute",
@@ -172949,7 +173306,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10421
+    "weeklyDownloads": 9615
   },
   {
     "name": "vite-plugin-external-cdn",
@@ -173040,7 +173397,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 139846
+    "weeklyDownloads": 123408
   },
   {
     "name": "vite-plugin-externals",
@@ -173069,7 +173426,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58400
+    "weeklyDownloads": 56947
   },
   {
     "name": "vite-plugin-externals-extension",
@@ -173470,7 +173827,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 301
+    "weeklyDownloads": 490
   },
   {
     "name": "vite-plugin-favicon-pwa",
@@ -173963,7 +174320,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 409
+    "weeklyDownloads": 78
   },
   {
     "name": "vite-plugin-flow",
@@ -174534,7 +174891,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 206
+    "weeklyDownloads": 71
   },
   {
     "name": "vite-plugin-fragments",
@@ -174756,7 +175113,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-plugin-full-reload",
@@ -174787,7 +175144,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 3378964
+    "weeklyDownloads": 3289553
   },
   {
     "name": "vite-plugin-function-string",
@@ -174961,7 +175318,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 71
+    "weeklyDownloads": 19
   },
   {
     "name": "vite-plugin-gas-react",
@@ -175328,7 +175685,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 209
+    "weeklyDownloads": 48
   },
   {
     "name": "vite-plugin-git-build-info",
@@ -175505,7 +175862,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 42
+    "weeklyDownloads": 17
   },
   {
     "name": "vite-plugin-git-semver",
@@ -175830,7 +176187,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 140577
+    "weeklyDownloads": 125472
   },
   {
     "name": "vite-plugin-glslx",
@@ -176200,7 +176557,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 52849
+    "weeklyDownloads": 44673
   },
   {
     "name": "vite-plugin-graphql-loader",
@@ -176229,7 +176586,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 70862
+    "weeklyDownloads": 70043
   },
   {
     "name": "vite-plugin-gren",
@@ -176708,7 +177065,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-hmr-public-copy",
@@ -176860,7 +177217,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 149
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-hot-export",
@@ -177005,7 +177362,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 859708
+    "weeklyDownloads": 757230
   },
   {
     "name": "vite-plugin-html-bien",
@@ -177165,7 +177522,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 14
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-html-entry-menifest",
@@ -177373,7 +177730,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 31965
+    "weeklyDownloads": 32387
   },
   {
     "name": "vite-plugin-html-inject-commands",
@@ -177559,7 +177916,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36988
+    "weeklyDownloads": 37970
   },
   {
     "name": "vite-plugin-html-mpa",
@@ -177651,7 +178008,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-plugin-html-pages",
@@ -178438,7 +178795,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 174
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-plugin-hydroxide",
@@ -178655,7 +179012,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-i18n-dev",
@@ -179029,7 +179386,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 34560
+    "weeklyDownloads": 27536
   },
   {
     "name": "vite-plugin-i18next-loader-cjs",
@@ -179155,7 +179512,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-iconfont",
@@ -179552,7 +179909,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 0
+    "weeklyDownloads": 623
   },
   {
     "name": "vite-plugin-ignore-public",
@@ -179800,7 +180157,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 290144
+    "weeklyDownloads": 269360
   },
   {
     "name": "vite-plugin-image-optimizer-remix",
@@ -180172,7 +180529,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 20032
+    "weeklyDownloads": 20128
   },
   {
     "name": "vite-plugin-imagemin-lts",
@@ -180414,7 +180771,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-import-cdn-fault-tolerant",
@@ -180666,7 +181023,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 92
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-index",
@@ -181027,7 +181384,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 35
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-plugin-inject-multi-html",
@@ -181372,7 +181729,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-inline-ts",
@@ -181662,7 +182019,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-intunnel",
@@ -182444,7 +182801,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-katabatic",
@@ -182695,7 +183052,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 23
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-plugin-kintone-dev",
@@ -183527,7 +183884,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1181
+    "weeklyDownloads": 799
   },
   {
     "name": "vite-plugin-license-check",
@@ -183684,7 +184041,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 607
+    "weeklyDownloads": 1018
   },
   {
     "name": "vite-plugin-linker",
@@ -183775,7 +184132,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7483
+    "weeklyDownloads": 6287
   },
   {
     "name": "vite-plugin-lit-css",
@@ -183970,7 +184327,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-local-mock",
@@ -184065,7 +184422,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 4
   },
   {
     "name": "vite-plugin-lottie",
@@ -184476,7 +184833,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 141000
+    "weeklyDownloads": 136189
   },
   {
     "name": "vite-plugin-manifest-sri-with-transformer",
@@ -185475,7 +185832,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-mempeak",
@@ -185504,7 +185861,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-merge",
@@ -186448,7 +186805,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-mocker",
@@ -186662,7 +187019,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1285
+    "weeklyDownloads": 477
   },
   {
     "name": "vite-plugin-module-script",
@@ -186781,7 +187138,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 203095
+    "weeklyDownloads": 199969
   },
   {
     "name": "vite-plugin-monaco-editor-esm",
@@ -186810,7 +187167,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 61828
+    "weeklyDownloads": 52578
   },
   {
     "name": "vite-plugin-monaco-editor-i18n",
@@ -186961,7 +187318,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7223
+    "weeklyDownloads": 5636
   },
   {
     "name": "vite-plugin-mono",
@@ -187554,7 +187911,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 106
+    "weeklyDownloads": 37
   },
   {
     "name": "vite-plugin-multiserver",
@@ -187584,7 +187941,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 118
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-naive-ui-md",
@@ -187900,7 +188257,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 727
+    "weeklyDownloads": 269
   },
   {
     "name": "vite-plugin-network-mock",
@@ -188241,7 +188598,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 90705
+    "weeklyDownloads": 90434
   },
   {
     "name": "vite-plugin-node-browser",
@@ -188301,7 +188658,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2536379
+    "weeklyDownloads": 2277227
   },
   {
     "name": "vite-plugin-node-polyfills-vite8",
@@ -189222,7 +189579,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 869
+    "weeklyDownloads": 492
   },
   {
     "name": "vite-plugin-open-icon",
@@ -189496,7 +189853,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-plugin-ops",
@@ -189528,7 +189885,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 43
+    "weeklyDownloads": 20
   },
   {
     "name": "vite-plugin-optimize-css-modules",
@@ -189793,6 +190150,40 @@
     "weeklyDownloads": 130
   },
   {
+    "name": "vite-plugin-ossify",
+    "description": "Compile Vue 3 loading skeletons from SFC templates with Vite.",
+    "keywords": [
+      "vue",
+      "vue3",
+      "vite",
+      "vite-plugin",
+      "skeleton",
+      "loading",
+      "ssr",
+      "tanstack-query"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/vite-plugin-ossify",
+      "repository": "https://github.com/QahNaaRlN/ossify",
+      "homepage": "https://github.com/QahNaaRlN/ossify#readme"
+    },
+    "version": "1.1.0",
+    "updatedAt": "2026-12-26T17:39:45.466Z",
+    "compatibility": {
+      "vite": {
+        "type": "compatible",
+        "versions": "^7.0.0 || ^8.0.0"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
     "name": "vite-plugin-osv-audit",
     "description": "Vite, Rollup and Rolldown plugin: npm audit for your lockfile at build time. Checks package-lock.json, pnpm-lock.yaml and yarn.lock against OSV.dev (CVE, GHSA and malicious-package advisories), prints vulnerable packages with severity and fixed version, o",
     "keywords": [
@@ -190007,7 +190398,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 42
+    "weeklyDownloads": 11
   },
   {
     "name": "vite-plugin-owl-xml-inline",
@@ -190069,7 +190460,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 58
+    "weeklyDownloads": 24
   },
   {
     "name": "vite-plugin-oxlint",
@@ -190098,7 +190489,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 188661
+    "weeklyDownloads": 154671
   },
   {
     "name": "vite-plugin-pack-info",
@@ -190392,7 +190783,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 295
+    "weeklyDownloads": 189
   },
   {
     "name": "vite-plugin-paraglide-sugar",
@@ -190812,7 +191203,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 184
+    "weeklyDownloads": 72
   },
   {
     "name": "vite-plugin-picker",
@@ -191000,7 +191391,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 26
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-pngine",
@@ -192476,7 +192867,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 12
+    "weeklyDownloads": 4
   },
   {
     "name": "vite-plugin-pug",
@@ -192722,7 +193113,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 8807124
+    "weeklyDownloads": 8749795
   },
   {
     "name": "vite-plugin-pwa-for-netr",
@@ -192893,7 +193284,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 111
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-qiankun-lite",
@@ -193020,7 +193411,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 300
+    "weeklyDownloads": 23
   },
   {
     "name": "vite-plugin-qinglong",
@@ -193106,7 +193497,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25238
+    "weeklyDownloads": 24102
   },
   {
     "name": "vite-plugin-quello",
@@ -193136,7 +193527,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 350
+    "weeklyDownloads": 357
   },
   {
     "name": "vite-plugin-query-cache-busting",
@@ -193336,7 +193727,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-rails",
@@ -193430,7 +193821,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 134
+    "weeklyDownloads": 8
   },
   {
     "name": "vite-plugin-raw-asset-uprooter",
@@ -194055,8 +194446,8 @@
       "repository": "https://github.com/kweyt/vite-plugin-react-html-string",
       "homepage": "https://github.com/kweyt/vite-plugin-react-html-string#readme"
     },
-    "version": "0.1.2",
-    "updatedAt": "2026-12-21T08:49:54.764Z",
+    "version": "0.1.3",
+    "updatedAt": "2026-12-26T10:41:47.281Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -194069,7 +194460,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 505
+    "weeklyDownloads": 271
   },
   {
     "name": "vite-plugin-react-inspect",
@@ -194343,7 +194734,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 251484
+    "weeklyDownloads": 208410
   },
   {
     "name": "vite-plugin-react-plus-vue",
@@ -196197,7 +196588,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 72166
+    "weeklyDownloads": 62877
   },
   {
     "name": "vite-plugin-require-context-lerna",
@@ -196311,7 +196702,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41989
+    "weeklyDownloads": 36771
   },
   {
     "name": "vite-plugin-require-transform-with-convert",
@@ -196463,7 +196854,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 57738
+    "weeklyDownloads": 57759
   },
   {
     "name": "vite-plugin-restart-2",
@@ -196546,7 +196937,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 103
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-rewrite",
@@ -196700,7 +197091,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 741240
+    "weeklyDownloads": 688864
   },
   {
     "name": "vite-plugin-robots",
@@ -197069,7 +197460,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1455
+    "weeklyDownloads": 265
   },
   {
     "name": "vite-plugin-rttist",
@@ -197354,7 +197745,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 64435
+    "weeklyDownloads": 64225
   },
   {
     "name": "vite-plugin-s3",
@@ -197623,7 +198014,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25828
+    "weeklyDownloads": 25922
   },
   {
     "name": "vite-plugin-satteri",
@@ -198913,7 +199304,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 996
+    "weeklyDownloads": 796
   },
   {
     "name": "vite-plugin-sharp",
@@ -199153,7 +199544,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 20215
+    "weeklyDownloads": 18920
   },
   {
     "name": "vite-plugin-shopify-ayue",
@@ -199413,7 +199804,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 191
+    "weeklyDownloads": 35
   },
   {
     "name": "vite-plugin-shopify-theme-islands",
@@ -199639,7 +200030,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 27394
+    "weeklyDownloads": 27551
   },
   {
     "name": "vite-plugin-simple-json-server",
@@ -200416,7 +200807,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56
+    "weeklyDownloads": 21
   },
   {
     "name": "vite-plugin-solid",
@@ -200448,7 +200839,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 2053898
+    "weeklyDownloads": 2025393
   },
   {
     "name": "vite-plugin-solid-markdown",
@@ -200666,7 +201057,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 229
+    "weeklyDownloads": 263
   },
   {
     "name": "vite-plugin-songma",
@@ -201014,7 +201405,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28
+    "weeklyDownloads": 3
   },
   {
     "name": "vite-plugin-splash-screen",
@@ -201888,7 +202279,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 28843
+    "weeklyDownloads": 28296
   },
   {
     "name": "vite-plugin-ssr-i18n",
@@ -201949,7 +202340,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 668
+    "weeklyDownloads": 144
   },
   {
     "name": "vite-plugin-stable-sri",
@@ -202118,7 +202509,7 @@
         "reason": "Uses Vite-specific APIs"
       }
     },
-    "weeklyDownloads": 3039732
+    "weeklyDownloads": 2759835
   },
   {
     "name": "vite-plugin-static-copy-jeecg-earth",
@@ -202393,7 +202784,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 119984
+    "weeklyDownloads": 120904
   },
   {
     "name": "vite-plugin-storybook-llm",
@@ -202453,7 +202844,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 5919533
+    "weeklyDownloads": 5406114
   },
   {
     "name": "vite-plugin-strip",
@@ -202548,7 +202939,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 89
+    "weeklyDownloads": 28
   },
   {
     "name": "vite-plugin-stripper",
@@ -202913,7 +203304,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 49875
+    "weeklyDownloads": 50775
   },
   {
     "name": "vite-plugin-stylelint-serve",
@@ -203091,8 +203482,8 @@
       "repository": "https://github.com/xlanstar/vite-plugin-subfont",
       "homepage": "https://github.com/xlanstar/vite-plugin-subfont#readme"
     },
-    "version": "0.3.1",
-    "updatedAt": "2026-12-10T14:20:47.810Z",
+    "version": "0.4.0",
+    "updatedAt": "2026-12-27T06:32:59.839Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -203105,7 +203496,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 100
+    "weeklyDownloads": 136
   },
   {
     "name": "vite-plugin-sugar",
@@ -203196,7 +203587,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 66
+    "weeklyDownloads": 8
   },
   {
     "name": "vite-plugin-svell",
@@ -203296,7 +203687,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 188
+    "weeklyDownloads": 21
   },
   {
     "name": "vite-plugin-svelte-inline-compile",
@@ -203423,7 +203814,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1005
+    "weeklyDownloads": 471
   },
   {
     "name": "vite-plugin-svelte-net",
@@ -203878,7 +204269,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 104672
+    "weeklyDownloads": 100294
   },
   {
     "name": "vite-plugin-svg-icons-icker",
@@ -204565,7 +204956,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 22
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-svg-spritemap",
@@ -204736,7 +205127,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 61
+    "weeklyDownloads": 1
   },
   {
     "name": "vite-plugin-svg-vectordrawable",
@@ -204770,7 +205161,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 47
+    "weeklyDownloads": 13
   },
   {
     "name": "vite-plugin-svg-vue-component-batch",
@@ -204978,7 +205369,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7236952
+    "weeklyDownloads": 7216946
   },
   {
     "name": "vite-plugin-svgr-indexer",
@@ -205202,7 +205593,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 116290
+    "weeklyDownloads": 97130
   },
   {
     "name": "vite-plugin-symfony-mf",
@@ -205448,7 +205839,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1182
+    "weeklyDownloads": 1457
   },
   {
     "name": "vite-plugin-tailwind-compat",
@@ -205547,7 +205938,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 24
+    "weeklyDownloads": 10
   },
   {
     "name": "vite-plugin-tailwind-obfuscator",
@@ -205867,7 +206258,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 25
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-tanstack-start-zephyr",
@@ -205961,12 +206352,12 @@
       "repository": "https://github.com/sep2/vite-plugin-taro",
       "homepage": "https://vpt.js.org"
     },
-    "version": "0.8.19",
-    "updatedAt": "2026-12-24T07:05:42.518Z",
+    "version": "0.8.20",
+    "updatedAt": "2026-12-26T16:02:40.955Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
-        "versions": "8.4.5"
+        "versions": "8.4.6"
       },
       "rollup": {
         "type": "unknown"
@@ -205975,7 +206366,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 4700
+    "weeklyDownloads": 4269
   },
   {
     "name": "vite-plugin-tauri",
@@ -206985,7 +207376,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 4
   },
   {
     "name": "vite-plugin-toml",
@@ -207028,7 +207419,7 @@
         "versions": "^1.0.0"
       }
     },
-    "weeklyDownloads": 2471
+    "weeklyDownloads": 2241
   },
   {
     "name": "vite-plugin-toon",
@@ -207879,7 +208270,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 119534
+    "weeklyDownloads": 120051
   },
   {
     "name": "vite-plugin-tw-auto-reference",
@@ -207911,7 +208302,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 6
   },
   {
     "name": "vite-plugin-twc",
@@ -208122,7 +208513,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 85
+    "weeklyDownloads": 13
   },
   {
     "name": "vite-plugin-tx3",
@@ -209087,7 +209478,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 44
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-unirate",
@@ -209600,7 +209991,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1006
+    "weeklyDownloads": 647
   },
   {
     "name": "vite-plugin-validate-env",
@@ -211330,7 +211721,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 193
+    "weeklyDownloads": 290
   },
   {
     "name": "vite-plugin-vue-define-options-name",
@@ -211451,7 +211842,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1519158
+    "weeklyDownloads": 1518792
   },
   {
     "name": "vite-plugin-vue-devtools-cn",
@@ -212229,7 +212620,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 47
+    "weeklyDownloads": 5
   },
   {
     "name": "vite-plugin-vue-mcp",
@@ -212352,7 +212743,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 41
+    "weeklyDownloads": 8
   },
   {
     "name": "vite-plugin-vue-page-to-editor",
@@ -213047,7 +213438,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1941
+    "weeklyDownloads": 1777
   },
   {
     "name": "vite-plugin-vue-template-inspector",
@@ -213332,7 +213723,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 11
+    "weeklyDownloads": 2
   },
   {
     "name": "vite-plugin-vue2-css-vars",
@@ -213635,7 +214026,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 7392
+    "weeklyDownloads": 4477
   },
   {
     "name": "vite-plugin-wasm-pack-2",
@@ -213846,7 +214237,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 33630
+    "weeklyDownloads": 29939
   },
   {
     "name": "vite-plugin-web-extension-support-inject",
@@ -213987,7 +214378,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 9
+    "weeklyDownloads": 8
   },
   {
     "name": "vite-plugin-webext",
@@ -214095,7 +214486,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 47972
+    "weeklyDownloads": 45068
   },
   {
     "name": "vite-plugin-webgpu",
@@ -214325,7 +214716,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 87
+    "weeklyDownloads": 35
   },
   {
     "name": "vite-plugin-wgsl-obfuscate",
@@ -214488,7 +214879,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 62547
+    "weeklyDownloads": 53754
   },
   {
     "name": "vite-plugin-windicss-elements-apply",
@@ -214592,8 +214983,8 @@
       "repository": "https://github.com/jkker/vite-plugin-windmill",
       "homepage": "https://github.com/jkker/vite-plugin-windmill#readme"
     },
-    "version": "1.920.0",
-    "updatedAt": "2026-12-25T10:43:53.403Z",
+    "version": "1.921.0",
+    "updatedAt": "2026-12-26T10:11:51.592Z",
     "compatibility": {
       "vite": {
         "type": "compatible",
@@ -214606,7 +214997,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 910
+    "weeklyDownloads": 913
   },
   {
     "name": "vite-plugin-wite",
@@ -214899,7 +215290,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 72118
+    "weeklyDownloads": 74341
   },
   {
     "name": "vite-plugin-xdive",
@@ -215360,7 +215751,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 262
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-plugin-ziggy",
@@ -216217,7 +216608,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 10
+    "weeklyDownloads": 7
   },
   {
     "name": "vite-pwa-sveltekit",
@@ -216347,7 +216738,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1341
+    "weeklyDownloads": 1340
   },
   {
     "name": "vite-react-locator",
@@ -216446,7 +216837,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 56689
+    "weeklyDownloads": 56844
   },
   {
     "name": "vite-react-view",
@@ -217071,7 +217462,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 40
+    "weeklyDownloads": 18
   },
   {
     "name": "vite-ssg",
@@ -217252,7 +217643,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 16031
+    "weeklyDownloads": 15658
   },
   {
     "name": "vite-svg-2-webfont",
@@ -217344,7 +217735,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 832328
+    "weeklyDownloads": 746498
   },
   {
     "name": "vite-svg-sprite-generator-plugin",
@@ -217390,7 +217781,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 85
+    "weeklyDownloads": 9
   },
   {
     "name": "vite-svg-sprite-wrapper",
@@ -217453,7 +217844,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1444
+    "weeklyDownloads": 504
   },
   {
     "name": "vite-svg-vue-component",
@@ -218051,7 +218442,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 295
+    "weeklyDownloads": 44
   },
   {
     "name": "vite4-plugin-babel",
@@ -218150,7 +218541,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 1445
+    "weeklyDownloads": 36
   },
   {
     "name": "viteauto-plugin-seo",
@@ -218702,8 +219093,8 @@
       "repository": "https://github.com/okineadev/vitepress-plugin-llms",
       "homepage": "https://github.com/okineadev/vitepress-plugin-llms#readme"
     },
-    "version": "1.15.0",
-    "updatedAt": "2026-11-10T14:22:17.817Z",
+    "version": "1.16.0",
+    "updatedAt": "2026-12-26T19:51:04.515Z",
     "compatibility": {
       "vite": {
         "type": "unknown"
@@ -219060,7 +219451,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 29
+    "weeklyDownloads": 4
   },
   {
     "name": "vitest-plugin-module-federation",
@@ -219125,7 +219516,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 36
+    "weeklyDownloads": 18
   },
   {
     "name": "vitral",
@@ -220695,6 +221086,39 @@
     "weeklyDownloads": 19
   },
   {
+    "name": "webxr-stream",
+    "description": "Let your computer draw a WebXR game and play it on a VR headset over Wi-Fi. Works in development and in published games.",
+    "keywords": [
+      "webxr",
+      "vr",
+      "streaming",
+      "headset",
+      "vite-plugin",
+      "threejs",
+      "aframe",
+      "babylonjs"
+    ],
+    "links": {
+      "npm": "https://npmx.dev/package/webxr-stream",
+      "repository": "https://github.com/tylermurry/webxr-stream",
+      "homepage": "https://github.com/tylermurry/webxr-stream#readme"
+    },
+    "version": "0.2.0",
+    "updatedAt": "2026-12-26T20:24:44.238Z",
+    "compatibility": {
+      "vite": {
+        "type": "unknown"
+      },
+      "rollup": {
+        "type": "unknown"
+      },
+      "rolldown": {
+        "type": "unknown"
+      }
+    },
+    "weeklyDownloads": 0
+  },
+  {
     "name": "wesl-plugin",
     "description": "",
     "keywords": [
@@ -220792,7 +221216,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 32
+    "weeklyDownloads": 8
   },
   {
     "name": "whooksh",
@@ -221108,7 +221532,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 38138
+    "weeklyDownloads": 39078
   },
   {
     "name": "wv-agent",
@@ -221267,7 +221691,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 64
+    "weeklyDownloads": 9
   },
   {
     "name": "yunji-tagger",
@@ -221536,7 +221960,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 119
+    "weeklyDownloads": 13
   },
   {
     "name": "znaki",
@@ -221574,7 +221998,7 @@
         "type": "unknown"
       }
     },
-    "weeklyDownloads": 141
+    "weeklyDownloads": 16
   },
   {
     "name": "zod-config",
